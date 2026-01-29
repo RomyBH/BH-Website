@@ -1,0 +1,405 @@
+Redesign the "For Physicians" page for Biography Health. This page targets physicians who might partner with Biography Health to offer whole genome sequencing to their patients. The current page is generic and doesn't convert. This redesign must speak directly to physician concerns and make it easy to schedule a demo.
+
+---
+
+## PAGE GOALS
+
+1. Immediately communicate the value proposition for physicians
+2. Address physician concerns (time, money, validity, workflow)
+3. Build credibility (clinical validity, physician testimonials)
+4. Make it effortless to schedule a conversation (Calendly embed)
+5. Qualify leads with smart intake questions
+
+---
+
+## BRAND GUIDELINES
+
+Follow all existing Biography Health brand guidelines:
+- Typography: Montserrat (Extra Bold, Bold, SemiBold, Regular, Light)
+- Colors: Purple #5143AD, Teal #5ECAAD, Blue #389CF6, Navy #172732
+- Text: #3F3F3F
+- Light Gray: #EDEDF0
+
+---
+
+## TARGET AUDIENCE
+
+**Primary:** Primary care physicians, internists, family medicine, concierge/DPC practices
+**Secondary:** Specialists interested in prevention (cardiology, oncology, integrative medicine)
+
+**What they care about:**
+- Revenue opportunity (new service line, patient retention)
+- Time investment (will this create more work?)
+- Clinical validity (is this real medicine or 23andMe?)
+- Patient experience (will my patients value this?)
+- Workflow integration (how does this fit my practice?)
+- Liability (am I on the hook for genetic counseling?)
+
+---
+
+## PAGE STRUCTURE
+
+### SECTION 1: Hero
+
+**Layout:** Two-column on desktop (text left, image/video right)
+
+**Background:** White or very light gray
+
+**Eyebrow (small, uppercase, Purple #5143AD):**
+FOR PHYSICIANS
+
+**Headline (Montserrat Extra Bold, Navy #172732, 40-44px):**
+Give your patients the complete picture. Without the complexity.
+
+**Subheadline (Montserrat Regular, #3F3F3F, 18-20px, max-width 520px):**
+Biography Health handles the sequencing, analysis, and reporting. You stay in the driver's seat—with actionable insights that help you practice truly preventive medicine.
+
+**Two CTAs:**
+- Primary button (Purple #5143AD): "Schedule a Demo →"
+- Secondary link (Teal #5ECAAD): "Watch How It Works →" (scrolls to video section)
+
+**Right side:**
+- Option A: Physician-focused stock image (doctor reviewing results with patient, warm and collaborative)
+- Option B: Video thumbnail with play button
+- Should feel professional but warm, not clinical/sterile
+
+---
+
+### SECTION 2: The Problem You're Solving
+
+**Layout:** Centered text with optional icon or visual
+
+**Background:** Light Gray #EDEDF0
+
+**Headline (Montserrat Bold, Navy #172732, 28-32px):**
+The science of medicine is outpacing the practice of medicine.
+
+**Body (Montserrat Regular, #3F3F3F, max-width 700px):**
+"Genomic medicine is no longer experimental—it's standard of care for prevention. But most practices don't have the infrastructure, expertise, or time to offer it.
+
+Biography Health closes that gap. We give you the tools to offer whole genome sequencing without adding complexity to your workflow."
+
+**Optional:** Three small stats or proof points:
+- "100% genome coverage"
+- "300+ conditions analyzed"
+- "150+ medications in PGx panel"
+
+---
+
+### SECTION 3: How It Works for Your Practice
+
+**Layout:** Four-step horizontal timeline (similar to patient "How It Works" but physician-focused)
+
+**Headline (Montserrat Bold, Navy #172732):**
+Simple integration. Powerful results.
+
+**Subheadline:**
+Here's how Biography Health fits into your practice:
+
+**Four Steps:**
+
+**Step 1: You Recommend**
+Icon: Conversation/handshake icon
+Description: "Identify patients who would benefit from comprehensive genetic insights—family history, prevention-focused, or managing complex conditions."
+
+**Step 2: We Handle the Rest**
+Icon: Package/lab icon
+Description: "Patient orders through Biography Health. We ship the kit, process the sample, and generate the reports. Zero admin work for your team."
+
+**Step 3: You Get Actionable Insights**
+Icon: Document/clipboard icon
+Description: "Receive a synthesized Blueprint with prioritized recommendations—pharmacogenomics, disease risk, screening suggestions—written for clinical action."
+
+**Step 4: You Guide the Plan**
+Icon: Stethoscope/care icon
+Description: "Use the insights to personalize care plans, adjust medications, and recommend targeted screenings. You stay the quarterback."
+
+**Design notes:**
+- Keep this scannable
+- Emphasize that Biography Health does the heavy lifting
+- Physician remains in control
+
+---
+
+### SECTION 4: Video — See It In Action
+
+**Layout:** Centered video embed with supporting text
+
+**Background:** White
+
+**Section label (small, uppercase, Teal #5ECAAD):**
+SEE IT IN ACTION
+
+**Headline (Montserrat Bold, Navy #172732):**
+Watch how Biography Health works with physician partners.
+
+**Video embed:**
+- YouTube/Vimeo embed
+- Prominent play button
+- Rounded corners (12px)
+- Max-width 800px, centered
+
+**Below video (optional):**
+Brief caption or quote from the video:
+"Biography Health handles the complexity so I can focus on what I do best—taking care of my patients."
+— Dr. [Name], [Specialty]
+
+---
+
+### SECTION 5: What Physicians Get
+
+**Layout:** Three feature cards (horizontal on desktop, stacked on mobile)
+
+**Headline (Montserrat Bold, Navy #172732):**
+What you get as a partner.
+
+**Three cards:**
+
+**Card 1: Clinical Decision Support**
+Icon: Brain/lightbulb icon (Teal)
+- "Actionable insights, not raw data. Every Blueprint includes prioritized recommendations, PGx guidance, and screening suggestions—ready for clinical use."
+
+**Card 2: Zero Workflow Burden**
+Icon: Clock/efficiency icon (Purple)
+- "We handle patient ordering, sample collection, lab processing, and report generation. Your team doesn't lift a finger."
+
+**Card 3: Revenue Opportunity**
+Icon: Growth/chart icon (Blue)
+- "Offer a premium service that deepens patient relationships and creates a new revenue stream. Patients pay Biography Health directly—no billing complexity for you."
+
+**Optional fourth card:**
+
+**Card 4: Ongoing Education & Support**
+Icon: Support/headset icon
+- "Access to our clinical team for questions, case consultations, and continuing education on genomic medicine."
+
+---
+
+### SECTION 6: Physician Testimonial
+
+**Layout:** Quote card with optional photo/video
+
+**Background:** Light Gray #EDEDF0
+
+**Section label (small, uppercase):**
+FROM OUR PHYSICIAN PARTNERS
+
+**Quote (Montserrat Regular Italic, #3F3F3F, 22px):**
+"Biography Health has transformed how I practice preventive medicine. I can offer my patients something no one else in my area can—and the insights have changed outcomes. The pharmacogenomics alone has been invaluable."
+
+**Attribution:**
+— Dr. Philip Bretsky, MD
+Board-certified Internist, Santa Monica, CA
+
+**Photo:** Headshot of Dr. Bretsky (if available)
+
+**Optional:** Link to full case study or "Read more →"
+
+---
+
+### SECTION 7: Common Questions (Physician-Specific FAQ)
+
+**Layout:** Accordion-style FAQ
+
+**Headline (Montserrat Bold, Navy #172732):**
+Questions physicians ask us.
+
+**FAQs:**
+
+**Q: How much time does this add to my workflow?**
+A: "Almost none. Patients order directly through Biography Health. We handle collection, processing, and reporting. You receive the finished Blueprint in your portal—typically a 10-15 minute review before your patient conversation."
+
+**Q: Is this clinically valid or wellness fluff?**
+A: "This is real genomic medicine. Whole genome sequencing from CLIA-certified, CAP-accredited labs. Reports are reviewed by our clinical team. We're not 23andMe—we're a tool for practicing physicians."
+
+**Q: What's my liability for genetic counseling?**
+A: "You're not providing genetic counseling—you're using genetic data to inform clinical decisions, which you already do with family history and lab work. We provide resources to help you communicate findings to patients."
+
+**Q: Do I need specialized training?**
+A: "No certification required. We provide onboarding, clinical guides, and ongoing support. Most physicians find the Blueprint intuitive—it's designed to be actionable, not academic."
+
+**Q: How do patients pay?**
+A: "Patients pay Biography Health directly. There's no billing, coding, or insurance complexity for your practice. You can offer it as a premium service without the admin headache."
+
+**Q: Can I see a sample report?**
+A: "Yes—schedule a demo and we'll walk you through a sample Blueprint and answer your specific questions."
+
+---
+
+### SECTION 8: Schedule a Demo (Calendly Embed)
+
+**Layout:** Two-column on desktop—intro text left, Calendly embed right
+
+**Background:** White
+
+**Headline (Montserrat Bold, Navy #172732):**
+See if Biography Health is right for your practice.
+
+**Body text (left side):**
+"Schedule a 20-minute call with our physician partnerships team. We'll walk you through:
+
+- How the platform works
+- Sample patient reports
+- Integration with your workflow
+- Revenue and pricing model
+- Answers to your specific questions
+
+No pressure. No obligation. Just a conversation to see if it's a fit."
+
+**Calendly embed (right side):**
+- Embed Calendly scheduling widget directly
+- Rounded container with subtle border
+- Should show available times inline (not just a "Schedule" button that opens new tab)
+
+**Calendly embed code placeholder:**
+```html
+<div class="calendly-inline-widget" data-url="https://calendly.com/biographyhealth/physician-demo" style="min-width:320px;height:630px;"></div>
+<script type="text/javascript" src="https://assets.calendly.com/assets/external/widget.js" async></script>
+```
+
+**Below Calendly:**
+"Prefer email? Reach us at physicians@biographyhealth.com"
+
+---
+
+### SECTION 9: Alternative — Intake Form (if Calendly isn't preferred)
+
+**If you want a form instead of/in addition to Calendly, use qualifying questions:**
+
+**Headline:**
+Tell us about your practice.
+
+**Form fields:**
+
+1. **First Name** (required)
+2. **Last Name** (required)
+3. **Email Address** (required)
+4. **Phone Number** (optional)
+5. **Practice Name** (required)
+6. **Your Specialty** (dropdown: Primary Care, Internal Medicine, Family Medicine, Cardiology, Oncology, Integrative/Functional, Concierge/DPC, Other)
+7. **Practice Type** (dropdown: Solo Practice, Group Practice, Hospital-Affiliated, Concierge/DPC, Academic, Other)
+8. **How many patients do you see per month?** (dropdown: <100, 100-300, 300-500, 500+)
+9. **What interests you most about Biography Health?** (checkboxes: Pharmacogenomics, Disease risk prevention, New revenue stream, Patient retention, Offering cutting-edge care, Other)
+10. **Anything else you'd like us to know?** (optional textarea)
+
+**Submit button:**
+"Request a Demo →"
+
+**Below form:**
+"We'll reach out within 1 business day to schedule a conversation."
+
+---
+
+### SECTION 10: Provider Directory Teaser (Optional — Keep it subtle)
+
+**Layout:** Small callout banner, not a major section
+
+**Background:** Navy #172732
+
+**Content:**
+"Coming soon: The Biography Health Provider Directory — a resource connecting patients with physicians who offer comprehensive genomic care. Interested in being listed?"
+
+**CTA link:**
+"Apply for early access →"
+
+**Design notes:**
+- This should NOT be prominent
+- It's a nice-to-have, not a conversion driver
+- Keep it small and below the main content
+
+---
+
+### SECTION 11: Final CTA
+
+**Layout:** Centered
+
+**Background:** Light Teal (#5ECAAD at 10% opacity)
+
+**Headline (Montserrat Bold, Navy #172732):**
+Ready to offer your patients something more?
+
+**Subheadline:**
+Join the physicians who are practicing truly preventive medicine.
+
+**CTA button (Purple #5143AD):**
+Schedule a Demo →
+
+---
+
+### SECTION 12: Footer
+
+Standard footer matching other pages.
+
+---
+
+## CONTENT DECISIONS
+
+### What to REMOVE from current page:
+- "Coming Soon" provider directory as a major section (undermines urgency)
+- Generic "5 reasons" list (weak and forgettable)
+- Basic name/email/phone form (doesn't qualify leads)
+
+### What to KEEP:
+- Dr. Bretsky testimonial (but make it more prominent)
+- The core message about closing the gap between science and practice
+
+### What to ADD:
+- Video embed
+- Calendly scheduling widget
+- Physician-specific FAQ addressing real concerns
+- Smart intake form with qualifying questions
+- Clear "how it works" for physician workflow
+
+---
+
+## TONE & VOICE
+
+This page should feel:
+- **Peer-to-peer** — Written by physicians for physicians
+- **Respectful of their time** — Get to the point
+- **Clinically credible** — Not salesy wellness speak
+- **Confident but not arrogant** — We're here to help, not lecture
+
+Avoid:
+- Marketing fluff ("revolutionize," "cutting-edge," "game-changer")
+- Overselling the revenue opportunity (physicians are skeptical)
+- Making it sound like more work for them
+
+---
+
+## RESPONSIVE BEHAVIOR
+
+**Desktop (>1024px):**
+- Two-column layouts where specified
+- Calendly embed inline
+- Horizontal step cards
+
+**Tablet (640-1024px):**
+- Calendly embed full-width below text
+- Steps as 2x2 grid
+
+**Mobile (<640px):**
+- Everything stacks
+- Calendly embed full-width
+- FAQ accordion works well on mobile
+
+---
+
+## SUCCESS CRITERIA
+
+- [ ] Value proposition is clear within 5 seconds
+- [ ] Physician concerns are addressed (time, validity, workflow, liability)
+- [ ] Video is easy to find and watch
+- [ ] Scheduling a demo takes <30 seconds (Calendly embed)
+- [ ] Form qualifies leads with smart questions
+- [ ] Dr. Bretsky testimonial adds credibility
+- [ ] Page feels peer-to-peer, not salesy
+- [ ] Mobile experience is clean
+- [ ] Brand guidelines followed throughout
+
+Build this page to convert interested physicians into demo calls by addressing their real concerns and making it effortless to take the next step.
+
+Summary of Key Changes:
+Current PageRedesignedGeneric headlineClear value prop: "Give your patients the complete picture. Without the complexity."No videoVideo prominently featuredBasic formCalendly embed + smart qualifying questions"Coming Soon" directory prominentMoved to small teaser at bottomWeak "5 reasons" listSpecific benefits addressing physician concernsNo FAQPhysician-specific FAQ addressing real objectionsGeneric testimonial placementDr. Bretsky featured prominently with quote
+
+This should convert much better. Physicians are busy and skeptical—this page respects their time and addresses what they actually care about.

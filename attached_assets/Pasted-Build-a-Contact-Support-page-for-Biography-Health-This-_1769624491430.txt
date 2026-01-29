@@ -1,0 +1,414 @@
+Build a Contact/Support page for Biography Health. This page is for inquiries and support—NOT for purchasing (that's the separate checkout flow). This page should be accessible via the footer, not the main navigation.
+
+---
+
+## PAGE PURPOSE
+
+This page serves people who:
+1. Have questions BEFORE buying (pre-sales)
+2. Need help AFTER buying (support)
+3. Have general inquiries (press, partnerships, etc.)
+
+This is NOT a checkout page. The "Get Started" button throughout the site goes to the checkout flow. This page is for questions only.
+
+---
+
+## BRAND GUIDELINES
+
+Follow all existing Biography Health brand guidelines:
+- Typography: Montserrat (Extra Bold, Bold, SemiBold, Regular, Light)
+- Colors: Purple #5143AD, Teal #5ECAAD, Blue #389CF6, Navy #172732
+- Text: #3F3F3F
+- Light Gray: #EDEDF0
+- Design elements: Biography Health Rings, DNA Strings (subtle, for texture)
+
+---
+
+## PAGE STRUCTURE
+
+### SECTION 1: Hero
+
+**Layout:** Centered, simple, minimal
+
+**Background:** White
+
+**Headline (Montserrat Extra Bold, Navy #172732, 40-44px):**
+We're here to help.
+
+**Subheadline (Montserrat Regular, #3F3F3F, 18px, max-width 560px):**
+Have a question about Biography Health? Reach out and we'll get back to you within one business day.
+
+---
+
+### SECTION 2: Contact Options (Route Visitors)
+
+**Layout:** Three cards in a row (desktop), stacked (mobile)
+
+**Purpose:** Help visitors self-select so inquiries get routed properly
+
+**Card 1: Thinking About Getting Started?**
+- Icon: Question mark or lightbulb (Teal #5ECAAD)
+- Title (Montserrat SemiBold, Navy): "Have questions first?"
+- Description (Montserrat Regular, #3F3F3F): "Not sure if Biography Health is right for you? Want to understand more before committing? We're happy to help."
+- Action: Scrolls to contact form
+
+**Card 2: Already a Customer?**
+- Icon: Lifebuoy or user icon (Purple #5143AD)
+- Title: "Need support?"
+- Description: "Questions about your results, your account, or next steps? Our team is here for you."
+- Action: Scrolls to contact form
+
+**Card 3: Physician or Partner?**
+- Icon: Stethoscope or handshake (Blue #389CF6)
+- Title: "Professional inquiries"
+- Description: "Interested in partnering with Biography Health or offering it to your patients?"
+- Action: Links to For Physicians page
+
+**Card styling:**
+- White background
+- Subtle shadow (0 2px 8px rgba(0,0,0,0.08))
+- Rounded corners (12px)
+- Hover: lift effect (translateY -2px, shadow increase)
+- Border-top accent in respective color (4px)
+
+---
+
+### SECTION 3: Contact Form + Contact Info
+
+**Layout:** Two-column on desktop (form 60%, contact info 40%), stacked on mobile
+
+**Background:** Light Gray #EDEDF0
+
+**Padding:** 60-80px top/bottom
+
+---
+
+**LEFT COLUMN: Contact Form**
+
+**Form headline (Montserrat Bold, Navy #172732, 28px):**
+Send us a message.
+
+**Form fields:**
+
+1. **First Name** (required)
+   - Type: text
+   - Placeholder: "First name"
+   - Width: 50% (inline with Last Name on desktop)
+
+2. **Last Name** (required)
+   - Type: text
+   - Placeholder: "Last name"
+   - Width: 50%
+
+3. **Email Address** (required)
+   - Type: email
+   - Placeholder: "you@example.com"
+   - Width: 100%
+   - Validation: Must be valid email format
+
+4. **Phone Number** (optional)
+   - Type: tel
+   - Placeholder: "(555) 555-5555"
+   - Width: 100%
+   - Helper text below: "Optional — if you'd prefer a call back"
+
+5. **What can we help with?** (required)
+   - Type: select/dropdown
+   - Placeholder: "Select a topic..."
+   - Options:
+     - "Questions about Biography Health"
+     - "Help me decide if this is right for me"
+     - "I'm ready to get started" (Note: could auto-redirect to checkout or show message)
+     - "Questions about my results"
+     - "Account or technical support"
+     - "Physician partnership inquiry"
+     - "Media or press inquiry"
+     - "Other"
+   - Width: 100%
+
+6. **Your Message** (required)
+   - Type: textarea
+   - Placeholder: "How can we help you?"
+   - Rows: 5 (min-height: 120px)
+   - Width: 100%
+
+7. **CAPTCHA** (required)
+   - Implementation: Google reCAPTCHA v2 ("I'm not a robot" checkbox)
+   - Position: Below message field, above submit button
+   - Must be completed before form submits
+
+**Submit button:**
+- Text: "Send Message"
+- Style: Purple #5143AD background, white text, full-width on mobile, auto-width on desktop
+- Hover: Darken slightly
+- Disabled state: Grayed out until all required fields + CAPTCHA complete
+
+**Form states:**
+
+*Validation errors:*
+- Show inline below each field
+- Red text (#DC2626 or similar)
+- Example: "Please enter a valid email address"
+
+*Submitting state:*
+- Button shows "Sending..." with loading spinner
+- Form fields disabled
+
+*Success state:*
+- Form replaced with success message:
+  - Headline: "Message sent!"
+  - Text: "Thanks for reaching out. We've received your message and will get back to you within one business day."
+  - Icon: Checkmark in Teal circle
+  - Optional: "Back to homepage" link
+
+*Error state:*
+- Show error message above form
+- "Something went wrong. Please try again or email us directly at support@biographyhealth.com"
+
+---
+
+**RIGHT COLUMN: Contact Information**
+
+**Section title (Montserrat SemiBold, Navy #172732, 20px):**
+Other ways to reach us
+
+**Email block:**
+- Icon: Envelope (Teal #5ECAAD)
+- Label (Montserrat SemiBold, Navy): "Email"
+- Value: support@biographyhealth.com
+- Make clickable: `mailto:support@biographyhealth.com`
+
+**Response time block:**
+- Icon: Clock (Purple #5143AD)
+- Label: "Response time"
+- Value: "Within 1 business day"
+
+**Office hours block (optional):**
+- Icon: Calendar (Blue #389CF6)
+- Label: "Office hours"
+- Value: "Monday – Friday, 9am – 5pm PT"
+
+**Mailing address (optional, only if you want physical mail):**
+- Icon: Location pin
+- Label: "Mailing address"
+- Value:
+Biography Health
+[Street Address]
+[City, State ZIP]
+
+**Visual styling:**
+- Stack blocks vertically
+- Each block has icon left, text right
+- Generous spacing between blocks (24px)
+- Icons: 24px, linear style, brand colors
+
+---
+
+### SECTION 4: Quick Links (Optional)
+
+**Layout:** Simple centered callout
+
+**Background:** White
+
+**Content:**
+"Looking for quick answers?"
+
+**Links (horizontal on desktop, stacked on mobile):**
+- "View FAQs →" (if you have an FAQ page/section)
+- "How It Works →" (links to How It Works page)
+- "What We Test →" (links to What We Test page)
+
+**Styling:**
+- Links in Teal #5ECAAD
+- Underline on hover
+
+---
+
+### SECTION 5: Ready to Get Started? (Soft CTA)
+
+**Layout:** Centered banner
+
+**Background:** Navy #172732
+
+**Padding:** 48px top/bottom
+
+**Content:**
+
+Headline (Montserrat Bold, white, 24px):
+"Ready to get your complete genetic blueprint?"
+
+Subheadline (Montserrat Regular, #EDEDF0, 16px):
+"No more questions? Start your journey today."
+
+CTA button (Teal #5ECAAD background, Navy text):
+"Get Started →"
+
+**Purpose:** Catch people who came to Contact but are actually ready to buy. Don't let them leave without seeing a path to purchase.
+
+---
+
+### SECTION 6: Footer
+
+Standard footer matching other pages.
+
+---
+
+## TECHNICAL IMPLEMENTATION
+
+### CAPTCHA Setup (Google reCAPTCHA v2)
+
+**1. Get API keys:**
+- Go to: https://www.google.com/recaptcha/admin
+- Register your site
+- Get Site Key (for frontend) and Secret Key (for backend)
+
+**2. Frontend implementation:**
+```html
+<!-- Add to <head> -->
+<script src="https://www.google.com/recaptcha/api.js" async defer></script>
+
+<!-- Add in form, before submit button -->
+<div class="g-recaptcha" data-sitekey="YOUR_SITE_KEY_HERE"></div>
+```
+
+**3. Backend verification:**
+```javascript
+// In your form submission handler
+const verifyCaptcha = async (token) => {
+  const response = await fetch('https://www.google.com/recaptcha/api/siteverify', {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+    body: `secret=YOUR_SECRET_KEY&response=${token}`
+  });
+  const data = await response.json();
+  return data.success;
+};
+
+app.post('/api/contact', async (req, res) => {
+  const { firstName, lastName, email, phone, topic, message } = req.body;
+  const captchaToken = req.body['g-recaptcha-response'];
+  
+  // Verify CAPTCHA
+  const isHuman = await verifyCaptcha(captchaToken);
+  if (!isHuman) {
+    return res.status(400).json({ error: 'CAPTCHA verification failed. Please try again.' });
+  }
+  
+  // Send email (using your preferred email service)
+  await sendEmail({
+    to: 'support@biographyhealth.com',
+    replyTo: email,
+    subject: `[Contact Form] ${topic} - ${firstName} ${lastName}`,
+    text: `
+Name: ${firstName} ${lastName}
+Email: ${email}
+Phone: ${phone || 'Not provided'}
+Topic: ${topic}
+
+Message:
+${message}
+    `,
+    html: `
+<h2>New Contact Form Submission</h2>
+<p><strong>Name:</strong> ${firstName} ${lastName}</p>
+<p><strong>Email:</strong> ${email}</p>
+<p><strong>Phone:</strong> ${phone || 'Not provided'}</p>
+<p><strong>Topic:</strong> ${topic}</p>
+<h3>Message:</h3>
+<p>${message.replace(/\n/g, '<br>')}</p>
+    `
+  });
+  
+  res.json({ success: true });
+});
+```
+
+**4. Email service options:**
+- **SendGrid** (recommended, free tier available)
+- **Postmark** (great deliverability)
+- **AWS SES** (cheapest at scale)
+- **Resend** (developer-friendly)
+
+---
+
+### Form Data Storage (Optional but Recommended)
+
+Store submissions in a database for tracking/follow-up:
+```javascript
+// Example with a simple database
+await db.collection('contactSubmissions').insertOne({
+  firstName,
+  lastName,
+  email,
+  phone,
+  topic,
+  message,
+  submittedAt: new Date(),
+  status: 'new' // Can update to 'responded', 'resolved', etc.
+});
+```
+
+---
+
+## RESPONSIVE BEHAVIOR
+
+**Desktop (>1024px):**
+- Three contact option cards in a row
+- Form (60%) and contact info (40%) side by side
+- Form fields: First/Last name inline
+
+**Tablet (768-1024px):**
+- Contact option cards: 3 in a row or 2+1
+- Form and contact info stack vertically
+- Form fields: First/Last name inline
+
+**Mobile (<768px):**
+- Everything stacks vertically
+- Contact option cards full-width, stacked
+- Form fields all full-width (First/Last name stack)
+- CAPTCHA centered
+- Submit button full-width
+
+---
+
+## ACCESSIBILITY
+
+- All form fields have associated labels (visible or aria-label)
+- Error messages are announced to screen readers (aria-live)
+- CAPTCHA has accessible alternative (reCAPTCHA handles this)
+- Color contrast meets WCAG AA standards
+- Form can be navigated and submitted via keyboard
+- Focus states are visible on all interactive elements
+
+---
+
+## PAGE LOCATION
+
+**Do NOT include in main navigation.**
+
+**Include in:**
+- Footer (under "Support" column)
+- Mobile hamburger menu (at bottom)
+- Small "Questions?" links near pricing/CTAs throughout site
+
+**URL:** `/contact` or `/support`
+
+---
+
+## SUCCESS CRITERIA
+
+- [ ] Page clearly communicates this is for questions, not purchasing
+- [ ] Three contact option cards help route visitors
+- [ ] Form collects all necessary info to respond helpfully
+- [ ] Dropdown "topic" field helps categorize inquiries
+- [ ] CAPTCHA is implemented and working (blocks spam)
+- [ ] Form submits successfully to support@biographyhealth.com
+- [ ] User sees clear success confirmation after submitting
+- [ ] Error states are handled gracefully
+- [ ] Contact email is visible for those who prefer direct email
+- [ ] "Ready to Get Started?" CTA captures buyers who landed here by mistake
+- [ ] Mobile experience is clean and usable
+- [ ] Brand guidelines followed throughout
+- [ ] Page is linked from footer, NOT main nav
+
+Build this page to be simple, functional, spam-resistant, and properly positioned as a support channel (not a conversion funnel).

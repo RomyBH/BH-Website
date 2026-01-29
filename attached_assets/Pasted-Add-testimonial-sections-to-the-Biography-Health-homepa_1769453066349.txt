@@ -1,0 +1,252 @@
+Add testimonial sections to the Biography Health homepage with placeholder content. These sections need to be designed to match the existing brand guidelines and be easily editable when real testimonials are collected.
+
+---
+
+## TESTIMONIAL DESIGN SYSTEM
+
+### Visual Style (consistent across all testimonials)
+
+**Quote styling:**
+- Font: Montserrat Regular Italic
+- Color: #3F3F3F
+- Size: 20-22px
+- Max-width: 680px
+- Large decorative quotation mark: Purple #5143AD at 15-20% opacity, positioned top-left of quote
+
+**Attribution styling:**
+- Font: Montserrat SemiBold
+- Color: Navy #172732
+- Format: "— [Name], [Title/Description]"
+- For physicians: "— Dr. [Name], [Specialty], [Location]"
+
+**Card styling (when used):**
+- Background: White or Light Gray #EDEDF0
+- Border-radius: 12px
+- Padding: 32-40px
+- Subtle shadow: 0 4px 16px rgba(0,0,0,0.08)
+- Optional: Purple #5143AD left border (4px) for physician testimonials
+
+**Photo placeholder (when used):**
+- Circular, 64-80px diameter
+- Gray placeholder with initials OR silhouette icon
+- Border: 2px solid #EDEDF0
+
+---
+
+## TESTIMONIAL PLACEMENTS
+
+### TESTIMONIAL 1: Patient — After Problem Section
+
+**Location:** Immediately after the "Your doctor can't protect you from what they can't see" section
+
+**Layout:** Centered quote card, max-width 720px
+
+**Placeholder content:**
+"I spent years managing my health reactively. Now I actually understand what I'm working with—and so does my doctor."
+— Michael R., Biography Health member
+
+**Design:** 
+- Light Gray #EDEDF0 background for the card
+- Decorative quotation mark graphic (Purple, low opacity)
+- Optional: Biography Health Rings pattern at 10% opacity as subtle background texture
+- No photo needed for this one
+
+---
+
+### TESTIMONIAL 2: Physician — After "Is this for you?" Section
+
+**Location:** Immediately after the "Is this for you?" persona cards section
+
+**Layout:** New section with light background, two-column on desktop (quote left, photo placeholder right), stacked on mobile
+
+**Section headline (small, above testimonial):**
+WHAT PHYSICIANS ARE SAYING
+Font: Montserrat SemiBold, uppercase, Purple #5143AD, letter-spacing 2px
+
+**Placeholder content:**
+"As a primary care physician, I've seen how whole genome data changes the conversation with my patients. They come in with real, actionable information—not guesses. It's transformed how I approach preventive care."
+— Dr. Sarah Chen, Internal Medicine, San Francisco, CA
+
+**Design:**
+- Section background: White
+- Quote card with Purple #5143AD left border (4px)
+- Right side: Circular photo placeholder (gray with stethoscope icon or "Dr." initials)
+- Add small note below: "[Physician testimonials collected from Biography Health network providers]"
+
+**Placeholder indicator:**
+Add a subtle dashed border or "PLACEHOLDER" watermark visible only in development/edit mode
+
+---
+
+### TESTIMONIAL 3: Patient — After Comparison Table
+
+**Location:** After the "Not all DNA tests are created equal" comparison table
+
+**Layout:** Offset layout — quote on left (55%), lifestyle image on right (45%)
+
+**Placeholder content:**
+"Three of my medications weren't right for my genetics. My doctor and I adjusted them within a week of getting my results. I finally feel like myself again."
+— Sarah T., Biography Health member
+
+**Design:**
+- Section background: Light Gray #EDEDF0
+- Quote on left with no card (just text on background)
+- Right side: Stock photo placeholder (warm, lifestyle—person looking healthy/confident, NOT medical setting)
+- Photo should have rounded corners (12px)
+
+**Image placeholder:**
+Use a gray box with text "Lifestyle Image" or source a stock photo matching brand guidelines: light, airy, positive, diverse
+
+---
+
+### TESTIMONIAL 4: Physician — Near Pricing Section (Optional)
+
+**Location:** Between "Serious science. Simple experience." trust badges and the pricing section
+
+**Layout:** Simple centered quote, no card
+
+**Section intro (small):**
+TRUSTED BY PHYSICIANS
+
+**Placeholder content:**
+"Biography Health gives my patients insights I simply couldn't access through standard testing. The pharmacogenomics data alone has changed how I prescribe medications."
+— Dr. James Wright, Family Medicine, Austin, TX
+
+**Design:**
+- Background: White
+- Simple centered layout
+- No card, just quote and attribution
+- Purple decorative quotation mark
+- Keep it compact—this is a credibility reinforcement, not a feature section
+
+---
+
+### TESTIMONIAL 5: Patient — Before Final CTA
+
+**Location:** Just before the "The answers are already inside you" final CTA section
+
+**Layout:** Full-width section with colored background, centered quote
+
+**Placeholder content:**
+"I bought this for peace of mind. What I got was a roadmap for the next 30 years of my health."
+— David L., Biography Health member
+
+**Design:**
+- Background: Light Purple (#5143AD at 8% opacity) or Light Teal (#5ECAAD at 10% opacity)
+- Large quote, centered
+- Generous padding (80px top/bottom)
+- No photo
+- This should feel like an emotional crescendo before the final CTA
+
+---
+
+## PLACEHOLDER MANAGEMENT SYSTEM
+
+Create a simple data structure so testimonials can be easily updated:
+```javascript
+const testimonials = {
+  patient1: {
+    quote: "I spent years managing my health reactively...",
+    name: "Michael R.",
+    title: "Biography Health member",
+    type: "patient",
+    photo: null, // Optional photo URL
+    isPlaceholder: true
+  },
+  physician1: {
+    quote: "As a primary care physician, I've seen how whole genome data changes the conversation...",
+    name: "Dr. Sarah Chen",
+    title: "Internal Medicine",
+    location: "San Francisco, CA",
+    type: "physician",
+    photo: null,
+    isPlaceholder: true
+  },
+  // ... etc
+};
+```
+
+**Placeholder indicator styling:**
+When `isPlaceholder: true`, add a subtle visual indicator (visible only to editors/admins):
+- Dashed border: 2px dashed #E8C742 (yellow from brand secondary colors)
+- Small label: "Placeholder testimonial" in corner
+- This helps the team know which testimonials still need real content
+
+---
+
+## RESPONSIVE BEHAVIOR
+
+**Desktop (>1024px):**
+- Two-column layouts where specified
+- Generous whitespace around quotes
+- Decorative elements visible
+
+**Tablet (640-1024px):**
+- Two-column layouts collapse to stacked
+- Reduce quote font size slightly (18-20px)
+- Maintain padding
+
+**Mobile (<640px):**
+- All layouts stacked
+- Quote font size: 18px
+- Reduce padding to 40-60px
+- Hide decorative quotation marks or reduce size significantly
+- Photos stack below quotes
+
+---
+
+## TESTIMONIAL SECTION DIVIDERS
+
+Between main content sections and testimonials, use subtle visual breaks:
+- Option A: Extra whitespace (60-80px)
+- Option B: Thin horizontal line (#EDEDF0, 1px)
+- Option C: Subtle gradient fade
+
+Do NOT use heavy dividers—testimonials should feel integrated, not like separate blocks.
+
+---
+
+## ACCESSIBILITY
+
+- Quote text must meet WCAG AA contrast requirements
+- Attribution must be programmatically associated with quote (use proper HTML structure)
+- Decorative quotation marks should have `aria-hidden="true"`
+- Photo placeholders need appropriate alt text: "Photo of [Name]" or "Testimonial photo placeholder"
+
+---
+
+## SUMMARY OF PLACEMENT ORDER
+
+1. Hero
+2. Credibility bar
+3. Problem section
+4. **→ PATIENT TESTIMONIAL #1** (Michael R.)
+5. One test. A lifetime of clarity.
+6. Know what's written in your DNA.
+7. Is this for you?
+8. **→ PHYSICIAN TESTIMONIAL #1** (Dr. Sarah Chen)
+9. How it works
+10. Comparison table
+11. **→ PATIENT TESTIMONIAL #2** (Sarah T.)
+12. Your health. Your data. Your decision.
+13. Trust badges
+14. **→ PHYSICIAN TESTIMONIAL #2** (Dr. James Wright) — optional
+15. Pricing
+16. **→ PATIENT TESTIMONIAL #3** (David L.)
+17. Final CTA
+18. Footer
+
+---
+
+## WHAT SUCCESS LOOKS LIKE
+
+After implementation:
+- [ ] 5 testimonial sections are placed correctly
+- [ ] Patient and physician testimonials are visually distinct (physician has left border accent)
+- [ ] All testimonials follow brand typography and colors
+- [ ] Placeholder content is clearly marked for future replacement
+- [ ] Responsive behavior works on all breakpoints
+- [ ] Testimonials feel integrated into page flow, not tacked on
+- [ ] The page now has human proof throughout the scroll journey
+
+Build these testimonial sections to be production-ready with placeholder content that can be swapped out as real testimonials are collected.

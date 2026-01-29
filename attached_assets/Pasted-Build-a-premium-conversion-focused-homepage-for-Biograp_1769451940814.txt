@@ -1,0 +1,616 @@
+Build a premium, conversion-focused homepage for Biography Health, a direct-to-consumer whole genome sequencing company. This design MUST follow the official brand guidelines exactly.
+
+---
+
+## BRAND GUIDELINES (MANDATORY)
+
+### Logo
+- Use the full horizontal logo in the navigation: Biography Health logo mark + wordmark
+- Logo mark can be used alone for favicon and small footprint applications
+- Minimum clear space: the height of the "o" in Biography Health on all sides
+- Do NOT stretch, rotate, recolor, or modify the logo in any way
+
+### Typography
+- Primary font: **Montserrat** (Google Fonts)
+- Weights to use:
+  - Extra Bold / Bold: Headlines
+  - SemiBold: Subheadlines, labels
+  - Regular: Body copy
+  - Light: Secondary text, captions
+- System fallback: Arial
+
+### Color Palette
+
+**Primary Colors:**
+- Purple: #5143AD (use for headlines, CTAs, accents)
+- Teal: #5ECAAD (accents, highlights, secondary buttons)
+- Blue: #389CF6 (accents, links, data visualization)
+- Navy: #172732 (dark backgrounds, footer, hero overlays)
+
+**Secondary Colors (use sparingly for graphics/data):**
+- Coral: #FA8773
+- Yellow: #E8C742
+- Deep Teal: #296680
+- Light Gray: #EDEDF0 (backgrounds, cards)
+
+**Text Color:**
+- Primary text: #3F3F3F (charcoal gray)
+- On dark backgrounds: White or #EDEDF0
+
+**Usage Rules:**
+- Purple and Navy for large headline text
+- Teal and Blue for accent colors and smaller headlines
+- Secondary colors for graphical content and data only
+
+### Photography Style
+- Light and airy, NOT dark or moody
+- Subjects exude positivity and vitality
+- Natural environments, not overly posed
+- Diverse representation
+- Avoid: blurry images, low resolution, clinical/sterile settings
+
+### Design Elements
+
+**Biography Health Rings:**
+- Deconstructed logo mark elements (the colored arc shapes)
+- Can be arranged around imagery or used as background texture
+- Can be paired with isolated people photos
+- Can be reduced to 15-30% opacity for subtle texture
+
+**Radiating Genomics Map:**
+- Circular pattern of colored data blocks radiating outward
+- Use as hero background, texture, or paired with isolated person
+- Reinforces "individualized health journey" concept
+
+**DNA Strings:**
+- Horizontal flowing lines of colored blocks/dashes
+- Use for dynamic color blocking, backgrounds, or texture
+- Can frame images or create visual interest
+
+### Iconography
+- Linear style icons only
+- Consistent stroke weight throughout
+- Use brand colors (Purple, Teal, Blue)
+
+---
+
+## PRODUCT POSITIONING
+
+Biography Health offers whole genome sequencing with AI-powered insights delivered directly to consumers. This is NOT genetic counseling—it's comprehensive genetic data + clear reports that empower people to have informed conversations with their doctors.
+
+**Key differentiators:**
+- 100% of genome sequenced (vs <2% from competitors)
+- AI-powered analysis, clinically reviewed
+- Direct-to-consumer (no physician gatekeeper required)
+- Patient owns their data completely
+- Future-proof (reanalyzed as science advances)
+
+**Price point:** $1,250 one-time (Founding Member pricing)
+
+---
+
+## PAGE STRUCTURE & COPY
+
+### SECTION 1: Navigation
+
+**Layout:** Sticky top bar, white background, subtle shadow on scroll
+
+- Left: Biography Health horizontal logo (full color)
+- Center nav items: What We Test | How It Works | For Physicians | Pricing
+- Right: "Get Started" button (Purple #5143AD background, white text, rounded corners)
+
+**Styling:**
+- Nav text: Montserrat SemiBold, #3F3F3F
+- Hover state on nav items: Purple #5143AD
+- Mobile: Hamburger menu icon, full-screen overlay nav
+
+---
+
+### SECTION 2: Hero
+
+**Layout:** Two-column on desktop (text left ~55%, visual right ~45%), full-width stacked on mobile
+
+**Background:** White or very light gray (#FAFAF8)
+
+**Left column content:**
+
+Eyebrow (small, uppercase, Montserrat SemiBold, Purple #5143AD):
+WHOLE GENOME SEQUENCING · AI INSIGHTS
+
+Headline (Montserrat Extra Bold, Navy #172732, 48-56px desktop):
+Your complete genetic blueprint. Finally in your hands.
+
+Subheadline (Montserrat Regular, #3F3F3F, 20px, max-width 480px):
+Whole genome sequencing with AI-powered insights—delivered directly to you, with results designed to share when you're ready.
+
+Primary CTA button (Purple #5143AD background, white text, Montserrat SemiBold):
+Get Started →
+
+Secondary link (Teal #5ECAAD text, Montserrat SemiBold):
+See What We Test →
+
+Trust signals (small, Montserrat Regular, #3F3F3F with Teal checkmarks):
+✓ Clinically reviewed results  ✓ Your data, your control
+
+**Right column visual:**
+Use the Radiating Genomics Map as the primary hero graphic. Overlay with two stat cards:
+
+Card 1 (Navy #172732 background, white text):
+- Label: GENOME COVERAGE (small, uppercase)
+- Value: 100%
+- Subtext: Every gene. Every variant.
+
+Card 2 (Purple #5143AD background, white text):
+- Label: CONDITIONS ANALYZED (small, uppercase)
+- Value: 300+
+- Subtext: Continuously updated with new science.
+
+**Design notes:** The radiating genomics map should feel like a "living map" of data—premium and complex but beautiful. Consider subtle animation (slow rotation or pulse) if performance allows.
+
+---
+
+### SECTION 3: Credibility Bar
+
+**Layout:** Horizontal strip, Light Gray #EDEDF0 background, centered content
+
+**Label (small, uppercase, Montserrat SemiBold, Navy #172732, letter-spacing 2px):**
+BUILT FOR PEOPLE WHO WANT TO LEAD WITH FORESIGHT, NOT FEAR.
+
+**Items (Montserrat Regular, #3F3F3F, separated by bullets or pipes):**
+Whole Genome Sequencing · AI-Powered Analysis · Clinically Reviewed · Your Data, Your Control
+
+---
+
+### SECTION 4: Problem/Stakes
+
+**Layout:** Centered text, generous padding top/bottom (80-100px)
+
+**Background:** White
+
+**Headline (Montserrat Bold, Navy #172732, 36-40px):**
+Your doctor can't protect you from what they can't see.
+
+**Body copy (Montserrat Regular, #3F3F3F, 18px, max-width 680px, centered):**
+
+Paragraph 1:
+Annual checkups catch problems after they start, and most DNA tests only glance at less than one percent of your genome.
+
+Paragraph 2:
+Biography reads the full picture so you and your doctor can act before issues appear—not after.
+
+**Design notes:** Keep this clean and punchy. White space is intentional.
+
+---
+
+### SECTION 5: Testimonial #1
+
+**Layout:** Centered quote card, subtle shadow, max-width 700px
+
+**Background:** Light Gray #EDEDF0 or white with border
+
+**Large quotation mark graphic:** Purple #5143AD, 15-30% opacity, decorative
+
+**Quote (Montserrat Regular Italic, #3F3F3F, 20px):**
+"I spent years managing my health reactively. Now I actually understand what I'm working with—and so does my doctor."
+
+**Attribution (Montserrat SemiBold, Navy #172732):**
+— Michael R., Biography Health member
+
+**Design option:** Add Biography Health Rings (deconstructed logo arcs) as subtle background decoration around the quote card.
+
+---
+
+### SECTION 6: What You Get
+
+**Layout:** Section header + intro + three cards
+
+**Background:** Light Gray #EDEDF0
+
+**Headline (Montserrat Bold, Navy #172732, 36-40px):**
+One test. A lifetime of clarity.
+
+**Body intro (Montserrat Regular, #3F3F3F, 18px, max-width 720px):**
+Biography Health reads one hundred percent of your genetic code—not the one to two percent most tests cover. Our AI analyzes your results against the latest research and delivers a clear, actionable report directly to you. No referrals. No confusion. Just answers.
+
+**Three cards (horizontal on desktop, stacked on mobile):**
+
+Card styling:
+- White background
+- Subtle shadow (0 4px 12px rgba(0,0,0,0.08))
+- Rounded corners (12px)
+- Padding: 32px
+- Hover: lift effect (translateY -4px, increased shadow)
+
+Card 1:
+- Number badge: "1" (Purple #5143AD background, white text, small circle top-left)
+- Title (Montserrat Bold, Navy #172732): Complete
+- Text (Montserrat Regular, #3F3F3F): Whole genome sequencing—every gene, every variant, nothing skipped.
+
+Card 2:
+- Number badge: "2" (Teal #5ECAAD background)
+- Title: Clear
+- Text: AI-powered insights translated into language you can actually use.
+
+Card 3:
+- Number badge: "3" (Blue #389CF6 background)
+- Title: Yours
+- Text: Delivered to you. Share with your doctor when and if you choose.
+
+---
+
+### SECTION 7: What You'll Discover
+
+**Layout:** Section header + subhead + 6 category cards (3x2 grid desktop, 2x3 tablet, stacked mobile) + CTA
+
+**Background:** White
+
+**Headline (Montserrat Bold, Navy #172732):**
+Know what's written in your DNA.
+
+**Subheadline (Montserrat Regular, #3F3F3F, max-width 600px):**
+Visual, intuitive categories help you understand which parts of your genome matter for today, tomorrow, and the people you love.
+
+**CTA link (right-aligned, Teal #5ECAAD, Montserrat SemiBold):**
+See Everything We Test →
+
+**Six category cards:**
+
+Card styling:
+- White background with Light Gray #EDEDF0 border or subtle shadow
+- Colored label tag at top (uppercase, small, Montserrat SemiBold)
+- Description below (Montserrat Regular, #3F3F3F)
+- Optional: linear icon in brand color
+
+1. Label (Purple #5143AD): DISEASE RISK
+   Text: Cardiac, cancer, neurological, and metabolic conditions before symptoms show up.
+
+2. Label (Teal #5ECAAD): DRUG RESPONSE
+   Text: How your body processes medications—what works, what doesn't, and what to avoid.
+
+3. Label (Blue #389CF6): CARRIER STATUS
+   Text: Inherited variants you could pass to future generations.
+
+4. Label (Purple #5143AD): HEREDITARY CONDITIONS
+   Text: Confirm what really runs in your family and what doesn't.
+
+5. Label (Teal #5ECAAD): FITNESS & NUTRITION
+   Text: How your genes influence energy, recovery, metabolism, and nutrient needs.
+
+6. Label (Blue #389CF6): ANCESTRY
+   Text: A complete view of your genetic heritage, not just broad regions.
+
+---
+
+### SECTION 8: Who This Is For
+
+**Layout:** Section header + subhead + 5 persona cards (horizontal scroll on mobile, grid on desktop)
+
+**Background:** Light Gray #EDEDF0
+
+**Headline (Montserrat Bold, Navy #172732):**
+Is this for you?
+
+**Subheadline (Montserrat Regular, #3F3F3F):**
+Biography Health is built for people who want to understand their health at the deepest level—and do something about it.
+
+**Five persona cards:**
+
+Card styling:
+- White background
+- Subtle shadow
+- Rounded corners
+- Small icon or illustration at top (optional, use brand colors)
+
+1. **You have a family history you can't ignore**
+   Heart disease, cancer, diabetes—you've seen it in your family. Now you can know if you carry the same risks.
+
+2. **You're tired of trial-and-error prescriptions**
+   Medications affect everyone differently. Your DNA reveals which ones are likely to work for your body.
+
+3. **You want to be proactive, not reactive**
+   You don't wait for symptoms. You want to know what's coming so you can act early.
+
+4. **You've done consumer DNA tests and want more**
+   23andMe and Ancestry only scratch the surface. You're ready for the complete picture.
+
+5. **You believe your health data belongs to you**
+   Not your insurance company. Not a hospital system. You.
+
+---
+
+### SECTION 9: How It Works
+
+**Layout:** Section header + 4 horizontal steps (timeline style on desktop, vertical stacked on mobile)
+
+**Background:** White
+
+**Headline (Montserrat Bold, Navy #172732):**
+Simple. Private. Empowering.
+
+**Subheadline (Montserrat Regular, #3F3F3F):**
+From order to action, every step is designed to fit into your life—not the other way around.
+
+**CTA link (Teal #5ECAAD):**
+See How It Works →
+
+**Four steps:**
+
+Step styling:
+- Number in colored circle (cycle through Purple, Teal, Blue, Purple)
+- Connecting line between steps on desktop (Light Gray #EDEDF0)
+- Title: Montserrat SemiBold, Navy
+- Text: Montserrat Regular, #3F3F3F
+
+1. **Order your kit**
+   Delivered discreetly to your door in days.
+
+2. **Collect your sample**
+   Simple at-home saliva collection in minutes.
+
+3. **Get your results**
+   AI-powered, clinically reviewed report in your secure account.
+
+4. **Take action**
+   Use the insights on your own or with your doctor.
+
+---
+
+### SECTION 10: Comparison Table
+
+**Layout:** Full-width section with prominent table
+
+**Background:** Light Gray #EDEDF0
+
+**Headline (Montserrat Bold, Navy #172732):**
+Not all DNA tests are created equal.
+
+**Table structure:**
+
+| FEATURE | CONSUMER TESTS | CLINICAL PANELS | BIOGRAPHY HEALTH |
+|---------|----------------|-----------------|-------------------|
+| Genome coverage | <1% | 1–2% | 100% |
+| Conditions analyzed | Limited traits | Specific genes only | 300+ conditions |
+| Drug response | Basic | Sometimes | Comprehensive |
+| Carrier screening | Partial | Varies | Full |
+| Future-proof | No | No | Yes |
+| You own your data | Limited | Rarely | Completely |
+
+**Table styling:**
+- Clean white background for table
+- Header row: Navy #172732 background, white text
+- Biography Health column: Light Purple tint background (#5143AD at 10% opacity) or Purple left border
+- Biography Health values: Purple #5143AD text, Montserrat SemiBold
+- Other columns: #3F3F3F text, Montserrat Regular
+- Alternating row colors: white / #F8F8F8
+- Mobile: Horizontal scroll or card-based comparison
+
+---
+
+### SECTION 11: Testimonial #2
+
+**Layout:** Offset layout—quote on left (60%), image placeholder on right (40%)
+
+**Background:** White
+
+**Quote (Montserrat Regular Italic, #3F3F3F, 22px):**
+"Three of my medications weren't right for my genetics. My doctor and I adjusted them within a week of getting my results."
+
+**Attribution (Montserrat SemiBold, Navy #172732):**
+— Sarah T., Biography Health member
+
+**Right side:** Placeholder for testimonial photo OR use Biography Health Rings design element with abstract person silhouette
+
+---
+
+### SECTION 12: Your Data, Your Control
+
+**Layout:** Two-column—text left, feature card right
+
+**Background:** White
+
+**Headline (Montserrat Bold, Navy #172732):**
+Your health. Your data. Your decision.
+
+**Body copy (Montserrat Regular, #3F3F3F):**
+
+Paragraph 1:
+This is your genetic information—not your insurer's and not locked inside a hospital portal.
+
+Paragraph 2:
+Keep it private, share it with your doctor, or return to it as the science evolves. Your genome stays the same; what you can do with it keeps improving.
+
+**Right side feature card:**
+
+Card styling: Navy #172732 background, white/light text, rounded corners
+
+Title (small uppercase, Teal #5ECAAD):
+FOR YOU & YOUR PHYSICIAN
+
+Description (Montserrat Regular, white):
+Exportable summaries, clinical references, and conversation guides for your next visit.
+
+Two feature rows:
+- Share securely → YOU CONTROL ACCESS (Teal badge)
+- Update over time → New insights, same genome.
+
+---
+
+### SECTION 13: Trust Badges
+
+**Layout:** Centered, horizontal row
+
+**Background:** Light Gray #EDEDF0
+
+**Headline (Montserrat Bold, Navy #172732):**
+Serious science. Simple experience.
+
+**Badges (Montserrat Regular, #3F3F3F, with small Teal dots or icons):**
+- CLIA-certified lab • CAP-accredited • HIPAA compliant • Clinically reviewed • Your data stays yours
+
+---
+
+### SECTION 14: Pricing
+
+**Layout:** Two-column—text left, pricing card right
+
+**Background:** White with subtle DNA Strings pattern at 10-15% opacity as texture
+
+**Headline (Montserrat Bold, Navy #172732):**
+One price. A lifetime of insights.
+
+**Body copy (Montserrat Regular, #3F3F3F):**
+Pay once for sequencing that never has to be repeated. As research advances, your existing data can unlock new reports without collecting another sample.
+
+**Pricing card:**
+
+Card styling:
+- White background
+- Purple #5143AD border or shadow accent
+- Rounded corners
+- Generous padding
+
+Label (small uppercase, Teal #5ECAAD):
+FOUNDING MEMBER PRICING
+
+Price (Montserrat Extra Bold, Navy #172732, 48px):
+$1,250
+
+Subtext (Montserrat Regular, #3F3F3F):
+one-time
+
+Includes (Montserrat Regular, #3F3F3F, smaller):
+Includes whole genome sequencing, secure storage, and ongoing updates to your insights.
+
+CTA button (full-width, Purple #5143AD background, white text):
+Get Started →
+
+**Below card (Montserrat Regular, #3F3F3F, smaller):**
+"What this typically costs elsewhere: $3,000–$5,000+"
+
+**Optional urgency line (Teal #5ECAAD text):**
+"Founding member pricing available for a limited time."
+
+---
+
+### SECTION 15: Testimonial #3
+
+**Layout:** Centered, simple quote on colored background
+
+**Background:** Light Purple (#5143AD at 5-10% opacity) or Light Teal
+
+**Quote (Montserrat Regular Italic, Navy #172732, 22px):**
+"I bought this for peace of mind. What I got was a roadmap for the next 30 years of my health."
+
+**Attribution (Montserrat SemiBold, Navy #172732):**
+— David L., Biography Health member
+
+---
+
+### SECTION 16: Final CTA
+
+**Layout:** Full-width section with Navy #172732 background
+
+**Background treatment:** Navy with Radiating Genomics Map or Biography Health Rings at 15-20% opacity as subtle texture
+
+**Headline (Montserrat Bold, white, 40px, centered):**
+The answers are already inside you.
+
+**Subheadline (Montserrat Regular, #EDEDF0, 20px, centered, max-width 600px):**
+One test. Every gene. Insights for life. Take the first step toward a more informed, proactive relationship with your health.
+
+**CTA button (Teal #5ECAAD background, Navy #172732 text, Montserrat SemiBold):**
+Get Started →
+
+---
+
+### SECTION 17: Footer
+
+**Layout:** Four-column grid on dark background
+
+**Background:** Navy #172732
+
+**Column 1:**
+- Biography Health logo (knockout/white version)
+- Tagline (Montserrat Light, #EDEDF0): "Your complete genetic story."
+- Description (Montserrat Light, #EDEDF0, smaller): "A direct-to-consumer whole genome sequencing service built for people who want clarity, not confusion."
+
+**Column 2 - Product (Montserrat SemiBold header, Regular links, #EDEDF0):**
+- What We Test
+- How It Works
+- Pricing
+- For Physicians
+
+**Column 3 - Company:**
+- About
+- Privacy
+- Terms
+- Contact
+
+**Column 4 - Connect:**
+- Text: "Get health insights, stories, and research highlights in your inbox."
+- Email input field (white background, rounded)
+- Subscribe button (Teal #5ECAAD background)
+
+**Bottom bar (border-top: 1px solid #296680):**
+© 2025 Biography Health. All rights reserved. | Privacy Policy | Terms of Service
+
+---
+
+## TECHNICAL SPECIFICATIONS
+
+**Framework:** React or Next.js
+**Styling:** Tailwind CSS with custom config for brand colors
+**Fonts:** Google Fonts - Montserrat (300, 400, 600, 700, 800)
+**Animations:** Framer Motion
+- Subtle fade-in on scroll for sections
+- Hover lift on cards
+- Optional: slow rotation on Radiating Genomics Map in hero
+
+**Responsive Breakpoints:**
+- Mobile: < 640px
+- Tablet: 640px - 1024px
+- Desktop: > 1024px
+
+**Performance:**
+- Lazy load images below fold
+- Optimize all assets
+- Use next/image if Next.js
+
+**Accessibility:**
+- Semantic HTML (proper heading hierarchy h1 > h2 > h3)
+- Alt text for all images
+- Color contrast meets WCAG AA
+- Focus states on interactive elements
+- Skip navigation link
+
+---
+
+## ASSETS TO CREATE/SOURCE
+
+1. **Radiating Genomics Map** - Create SVG based on brand guidelines (circular data visualization)
+2. **Biography Health Rings** - Create SVG elements from deconstructed logo mark
+3. **DNA Strings** - Create SVG horizontal pattern elements
+4. **Category icons** - 6 linear icons matching brand style
+5. **Photography** - Source stock photos matching brand photography guidelines (light, airy, diverse, positive, NOT clinical)
+6. **Logo files** - Full color horizontal, knockout horizontal, logo mark
+
+---
+
+## QUALITY CHECKLIST
+
+Before delivery, verify:
+- [ ] All colors match brand palette exactly
+- [ ] Montserrat is loading and rendering correctly
+- [ ] Logo usage follows clear space and minimum size rules
+- [ ] Photography style matches guidelines (light, airy, positive)
+- [ ] Design elements (Rings, Genomics Map, DNA Strings) are used appropriately
+- [ ] Icons are linear style with consistent stroke weight
+- [ ] Does this feel like a $1,250 product?
+- [ ] Comparison table clearly shows Biography's advantage
+- [ ] Pricing is justified with value comparison
+- [ ] Three testimonial placements exist
+- [ ] "Who This Is For" section helps visitors self-identify
+- [ ] Mobile experience is polished
+- [ ] All CTAs are prominent and use correct styling
+
+Build this as a production-ready homepage that converts visitors at a premium price point while staying 100% on-brand.

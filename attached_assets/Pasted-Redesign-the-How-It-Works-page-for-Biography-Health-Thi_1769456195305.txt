@@ -1,0 +1,363 @@
+Redesign the "How It Works" page for Biography Health. This page must convert visitors who are interested but need to understand the process before committing to a $1,250 purchase. The current page has good content but poor hierarchy and tries to do too much.
+
+---
+
+## PAGE GOALS (in order of priority)
+
+1. Make the process feel simple and approachable (not intimidating)
+2. Build trust through a real patient story
+3. Show what they'll receive (make the deliverable tangible)
+4. Help visitors self-qualify
+5. Drive to "Get Started"
+
+---
+
+## BRAND GUIDELINES
+
+Follow all existing Biography Health brand guidelines:
+- Typography: Montserrat (Extra Bold, Bold, SemiBold, Regular, Light)
+- Colors: Purple #5143AD, Teal #5ECAAD, Blue #389CF6, Navy #172732
+- Text: #3F3F3F
+- Light Gray: #EDEDF0
+- Design elements: Biography Health Rings, Radiating Genomics Map, DNA Strings
+
+---
+
+## PAGE STRUCTURE
+
+### SECTION 1: Hero
+
+**Layout:** Centered text, clean and simple
+
+**Background:** White with subtle DNA Strings pattern at 5% opacity
+
+**Eyebrow (small, uppercase, Purple #5143AD):**
+HOW IT WORKS
+
+**Headline (Montserrat Extra Bold, Navy #172732, 44-48px):**
+From your DNA to your action plan.
+
+**Subheadline (Montserrat Regular, #3F3F3F, 20px, max-width 640px):**
+Four simple steps to understand your complete genetic blueprint—and what to do about it.
+
+**CTA button (Purple #5143AD):**
+Get Started →
+
+---
+
+### SECTION 2: The Four Steps
+
+**Layout:** Horizontal timeline on desktop, vertical on mobile
+
+**Section intro (optional):**
+Skip heavy intro text. Let the steps speak for themselves.
+
+**Visual:** Clean step cards connected by a subtle line or arrow
+
+**Step 1:**
+- Number: Large "1" or circular badge (Purple #5143AD)
+- Icon: Box/package icon (linear style)
+- Title (Montserrat SemiBold, Navy): Order your kit
+- Description (Montserrat Regular, #3F3F3F): 
+  "Your at-home collection kit arrives in 2-3 days. Everything you need is inside."
+- Time indicator: "2-3 days"
+
+**Step 2:**
+- Number: "2" (Teal #5ECAAD)
+- Icon: Test tube or saliva icon
+- Title: Collect your sample
+- Description: 
+  "Simple saliva collection takes about 5 minutes. No blood draw, no clinic visit. Ship it back in the prepaid box."
+- Time indicator: "5 minutes"
+
+**Step 3:**
+- Number: "3" (Blue #389CF6)
+- Icon: DNA/analysis icon
+- Title: We analyze everything
+- Description: 
+  "Your complete genome is sequenced and analyzed by our AI, then reviewed by our clinical team. We look at over 6 billion data points."
+- Time indicator: "4-6 weeks"
+
+**Step 4:**
+- Number: "4" (Purple #5143AD)
+- Icon: Document/blueprint icon
+- Title: Get your Blueprint
+- Description: 
+  "Your personalized DNAbled Blueprint arrives in your secure portal—with clear insights and actionable next steps for you and your doctor."
+- Time indicator: "Results delivered"
+
+**Design notes:**
+- Keep this section VISUAL and SCANNABLE
+- Time indicators help set expectations
+- Icons should be consistent linear style in brand colors
+- On mobile, stack vertically with connecting line
+
+---
+
+### SECTION 3: Video Testimonial — Sarah's Story
+
+**Layout:** Two-column on desktop (video left, text right), stacked on mobile
+
+**Background:** Light Gray #EDEDF0
+
+**Section label (small, uppercase, Teal #5ECAAD):**
+REAL RESULTS
+
+**Headline (Montserrat Bold, Navy #172732, 32px):**
+How Sarah reversed bone loss before it became a problem.
+
+**Video embed (left side):**
+- YouTube embed placeholder
+- Thumbnail with play button overlay
+- Rounded corners (12px)
+- Aspect ratio 16:9
+
+**Text summary (right side):**
+
+"Sarah came to Biography Health in her 40s. Fit, active, and feeling healthy—but her family history told a different story. Osteoporosis ran in her family.
+
+Standard healthcare would have told her to wait for symptoms.
+
+**Her Blueprint revealed:**"
+
+Bullet points (with Teal checkmarks):
+- ✓ She'd inherited the genetic risk for osteoporosis
+- ✓ Early scans showed bone loss had already started
+- ✓ Her genetics indicated she'd respond well to targeted supplements—not prescriptions
+
+**Result callout (highlighted box or bold text):**
+"Sarah didn't just slow bone loss. She reversed it—because she didn't wait for a diagnosis."
+
+**Design notes:**
+- This section should feel warm and human
+- The video is the star—make it prominent
+- Text supports but doesn't overwhelm
+- Consider adding Sarah's photo if video thumbnail isn't compelling
+
+---
+
+### SECTION 4: What You'll Receive
+
+**Layout:** Section header + visual breakdown of the deliverable package
+
+**Background:** White
+
+**Headline (Montserrat Bold, Navy #172732):**
+Inside your complete DNAbled package.
+
+**Subheadline (Montserrat Regular, #3F3F3F):**
+One test. Eight specialized reports. One synthesized Blueprint.
+
+**Visual layout:** Three-tier structure showing the components
+
+**Tier 1: The Foundation**
+
+Card/block:
+- Title: Whole Genome Sequencing
+- Description: "Your complete genetic code—over 6 billion data points—sequenced and stored securely. This is the foundation everything else is built on."
+- Visual: DNA helix icon or Radiating Genomics Map element
+
+**Tier 2: Eight Specialized Reports (Grid of 8 small cards)**
+[Ancestry]      [Fitness]       [Nutrition]     [Disease Risk]
+[Cancer Risk]   [Cardio Risk]   [Drug Response] [Hereditary]
+
+Each card:
+- Small icon
+- Report name (Montserrat SemiBold)
+- One-line description or provider name
+- Subtle hover effect
+
+**Report details:**
+
+1. **Ancestry Report** — Your complete genetic heritage
+2. **Fitness Genetics** — Exercise response and recovery
+3. **Nutrition Genetics** — How you process nutrients
+4. **Polygenic Risk Scores** — Disease predispositions
+5. **Cancer Risk Assessment** — Specialized cancer screening
+6. **Cardiometabolic Risk** — Heart and metabolic health
+7. **Pharmacogenomics** — Drug response for 150+ medications
+8. **Hereditary Screening** — Single-gene variant analysis
+
+**Tier 3: Your DNAbled Blueprint (Highlighted/Featured)**
+
+Larger card with emphasis:
+- Title: Your DNAbled Blueprint
+- Description: "The final synthesis that brings it all together. Your genetics combined with your health history, family history, and lab work—translated into prioritized recommendations and actionable next steps for you and your doctor."
+- Visual: Document icon or mockup of report cover
+- CTA: "View Sample Blueprint →"
+
+**Bonus row: Your Personal Health Context**
+
+Small text or icons showing:
+"Your genetic insights are combined with:"
+- Your current health status & medications
+- Your family health history
+- Your recent lab work
+
+---
+
+### SECTION 5: Is This Right For You?
+
+**Layout:** Two-column comparison (Good fit vs. Not a good fit)
+
+**Background:** Light Gray #EDEDF0
+
+**Headline (Montserrat Bold, Navy #172732, centered):**
+Is Biography Health right for you?
+
+**Subheadline (Montserrat Regular, #3F3F3F, centered):**
+This isn't for everyone. Here's how to know if it's for you.
+
+**Two cards side by side:**
+
+**Card 1: "You're a good fit if..." (Teal border or accent)**
+
+- ✓ You have a family history of serious conditions (heart disease, cancer, Alzheimer's, diabetes)
+- ✓ You're currently healthy but want to stay that way
+- ✓ You're tired of generic health advice that ignores your biology
+- ✓ You want your doctor to have better information
+- ✓ You're willing to act on what you learn
+
+Icon: Checkmark or thumbs up
+Background: White with Teal left border (4px)
+
+**Card 2: "This isn't for you if..." (Gray/muted styling)**
+
+- ✗ You only want ancestry information (try 23andMe)
+- ✗ You want a quick fix without making changes
+- ✗ You're not ready to adjust how you eat, move, or live
+- ✗ You expect someone else to fix it for you
+
+Icon: X or hand/stop icon
+Background: White with Gray left border
+Text slightly muted
+
+**Design notes:**
+- The "good fit" card should be visually dominant
+- The "not for you" card is honest but not harsh—it builds trust
+- This section qualifies leads and reduces post-purchase regret
+
+---
+
+### SECTION 6: Credibility / Trust
+
+**Layout:** Simple centered section
+
+**Background:** White
+
+**Headline (Montserrat SemiBold, Navy #172732):**
+Serious science. Simple experience.
+
+**Trust badges (horizontal row with Teal dots):**
+- CLIA-certified lab • CAP-accredited • HIPAA compliant • Clinically reviewed • Your data stays yours
+
+**Optional: Founder credibility line**
+"Pioneered by Dr. William Stanford in 2018 at Beverly Hills Institute for Precision Medicine"
+(Small text, centered, #3F3F3F)
+
+---
+
+### SECTION 7: Pricing Reminder
+
+**Layout:** Compact pricing callout (not full pricing section—that's on Pricing page)
+
+**Background:** Navy #172732
+
+**Content:**
+
+Headline (white, Montserrat Bold):
+"One test. One price. A lifetime of insights."
+
+Price (white, large):
+$1,250
+
+Subtext (light gray):
+"Founding member pricing • One-time payment • Includes all reports + ongoing updates"
+
+CTA button (Teal #5ECAAD background, Navy text):
+Get Started →
+
+Secondary link (white, underlined):
+"View full pricing details →"
+
+---
+
+### SECTION 8: Final CTA
+
+**Layout:** Centered, clean
+
+**Background:** White or Light Gray
+
+**Headline (Montserrat Bold, Navy #172732):**
+Ready to see what your DNA reveals?
+
+**Subheadline:**
+Join thousands who've taken control of their health with complete genetic insights.
+
+**CTA button (Purple #5143AD):**
+Get Started →
+
+**Secondary link:**
+"Have questions? Contact us →"
+
+---
+
+### SECTION 9: Footer
+
+Standard footer matching homepage.
+
+---
+
+## CONTENT DECISIONS
+
+### What to REMOVE from current page:
+- Heavy intro paragraph about "proprietary process" (too corporate)
+- Redundant explanations
+- The long "Biography Health reads your entire genetic code" paragraph (already covered on homepage)
+
+### What to KEEP:
+- Sarah's story (but make it a VIDEO section, not just text)
+- The four-step process
+- "Is it right for you" qualification
+- Report breakdown
+
+### What to ADD:
+- Time indicators on steps (sets expectations)
+- Video embed for testimonial
+- Clearer visual hierarchy
+- Pricing reminder before final CTA
+
+---
+
+## RESPONSIVE BEHAVIOR
+
+**Desktop (>1024px):**
+- Steps as horizontal timeline
+- Two-column layouts for testimonial and qualification sections
+- Report grid as 4x2
+
+**Tablet (640-1024px):**
+- Steps as 2x2 grid
+- Testimonial stacks (video on top)
+- Report grid as 4x2
+
+**Mobile (<640px):**
+- Steps as vertical timeline
+- Everything stacks
+- Report grid as 2x4 or scrollable horizontal
+- Qualification cards stack vertically
+
+---
+
+## SUCCESS CRITERIA
+
+- [ ] The process feels simple (4 steps, not overwhelming)
+- [ ] Sarah's video testimonial is prominent and easy to watch
+- [ ] Visitors understand exactly what they'll receive
+- [ ] The "Is it right for you" section helps people self-qualify
+- [ ] Clear CTAs throughout the page
+- [ ] Page flows logically toward conversion
+- [ ] Brand guidelines followed throughout
+- [ ] Mobile experience is clean
+
+Build this page to convert interested visitors into customers by making the process feel approachable and the value crystal clear.

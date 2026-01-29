@@ -1,0 +1,376 @@
+Build the About Us page for Biography Health. This page tells the company story, introduces the leadership team, and builds trust for a $1,250 purchase decision. Use narrative storytelling instead of bullet points and corporate speak. The page should feel human, credible, and compelling.
+
+---
+
+## PAGE PURPOSE
+
+This page answers:
+1. Why does Biography Health exist?
+2. Who are the people behind it?
+3. What do they believe that's different?
+4. Can I trust them with my health data and $1,250?
+
+This is NOT a corporate overview. It's a story about real people solving a real problem.
+
+---
+
+## BRAND GUIDELINES
+
+Follow all existing Biography Health brand guidelines:
+- Typography: Montserrat (Extra Bold, Bold, SemiBold, Regular, Light)
+- Colors: Purple #5143AD, Teal #5ECAAD, Blue #389CF6, Navy #172732
+- Text: #3F3F3F
+- Light Gray: #EDEDF0
+- Design elements: Biography Health Rings, DNA Strings (subtle backgrounds)
+
+---
+
+## PAGE STRUCTURE
+
+### SECTION 1: Hero
+
+**Layout:** Centered text, minimal, confident
+
+**Background:** White with subtle DNA Strings pattern at 5% opacity
+
+**Eyebrow (small, uppercase, Purple #5143AD):**
+ABOUT US
+
+**Headline (Montserrat Extra Bold, Navy #172732, 44-48px):**
+We believe your doctor shouldn't have to wait for you to get sick.
+
+**Subheadline (Montserrat Regular, #3F3F3F, 18-20px, max-width 640px):**
+Biography Health exists because modern medicine is reactive. We're building something different—a way to see what's coming and act before it arrives.
+
+---
+
+### SECTION 2: The Origin Story
+
+**Layout:** Single column, narrative text with generous line height (1.7-1.8)
+
+**Background:** White
+
+**Section headline (Montserrat Bold, Navy #172732, 28-32px):**
+How we got here.
+
+**Narrative text (Montserrat Regular, #3F3F3F, 17-18px, max-width 720px, centered):**
+
+"In 2018, Dr. William Stanford faced a question that would change the direction of his career.
+
+After 15 years practicing hospital medicine at Cedars-Sinai—caring for over 100,000 patients—he kept seeing the same pattern: people arrived sick, and medicine scrambled to catch up. Heart attacks that could have been predicted. Cancers caught too late. Medications that didn't work because no one knew how the patient would metabolize them.
+
+He wondered: what if we could see this coming?
+
+That year, Dr. Stanford completed certification in genetics and genomics through Stanford University and founded the Beverly Hills Institute for Precision Medicine. He began offering something different—comprehensive genetic analysis combined with family history, lifestyle, and lab data—to help patients and their doctors get ahead of disease instead of chasing it.
+
+The results were remarkable. Patients discovered risks they never knew they had. Doctors finally had the information they needed to practice truly preventive care.
+
+But there was a problem: this level of care was only available to a handful of patients who could find their way to a specialized practice.
+
+Meanwhile, tech veteran Bill Turpin was working on a different piece of the puzzle. After decades building companies at the forefront of computing—from personal computers to the internet to cloud platforms—he saw an opportunity to bring the same transformation to healthcare. His vision: a platform that could centralize and make sense of a person's complete health picture.
+
+When Bill and Dr. Stanford met, the pieces clicked.
+
+Dr. Stanford had the clinical expertise and the proof that precision medicine worked. Bill had the technology vision and the experience scaling transformative ideas. Together, they saw a way to bring comprehensive genomic medicine to everyone—not just the privileged few who could access a specialized practice.
+
+Biography Health was born."
+
+**Design notes:**
+- Use generous whitespace
+- Consider a subtle pull quote in the middle: "What if we could see this coming?"
+- Optional: Include a photo of Dr. Stanford and Bill together (if available)
+
+---
+
+### SECTION 3: What We Believe
+
+**Layout:** Narrative with subtle visual breaks
+
+**Background:** Light Gray #EDEDF0
+
+**Section headline (Montserrat Bold, Navy #172732, 28-32px):**
+What we believe.
+
+**Narrative text (Montserrat Regular, #3F3F3F, 17-18px, max-width 720px):**
+
+"We believe the current model of healthcare is backwards.
+
+Most medicine waits for something to go wrong, then reacts. You get a diagnosis, then you get treatment. But by that point, the damage is often done—and the options are limited.
+
+We believe there's a better way.
+
+**Your genetics don't change, but what you know about them can.**
+
+Your DNA contains information about disease risks, drug responses, and inherited conditions—insights that could guide decisions for the rest of your life. But most people never access this information. And when they do, it's often fragmented, incomplete, or disconnected from anyone who can help them act on it.
+
+We built Biography Health to close that gap.
+
+**Your data belongs to you.**
+
+This isn't a footnote in a privacy policy. It's a founding principle. We don't sell your genetic data. We don't share it without your explicit consent. And if you ever choose to contribute to research, you should be compensated—not exploited.
+
+**Prevention beats treatment.**
+
+The best healthcare isn't the most advanced treatment for a disease you already have. It's never getting that disease in the first place. Whole genome sequencing, combined with your family history and health data, gives you and your doctor the information to make that possible.
+
+**Your doctor should have better tools.**
+
+We're not replacing physicians. We're arming them with insights they've never had access to before—pharmacogenomics that prevent adverse drug reactions, risk scores that prioritize screenings, hereditary findings that change the conversation. We believe precision medicine should be in the hands of every primary care doctor, not locked away in academic centers."
+
+**Design notes:**
+- Bold the key belief statements to create visual rhythm
+- Consider subtle left border accents (Teal or Purple) on key paragraphs
+- Don't use bullet points—keep it flowing narrative
+
+---
+
+### SECTION 4: Leadership Team
+
+**Layout:** Section intro + team member cards
+
+**Background:** White
+
+**Section headline (Montserrat Bold, Navy #172732, 28-32px):**
+The team behind Biography Health.
+
+**Section intro (Montserrat Regular, #3F3F3F, max-width 640px):**
+"We're physicians, scientists, technologists, and operators who believe healthcare can be fundamentally better. Here's who we are."
+
+---
+
+**Team member cards (2 per row on desktop, 1 per row on mobile):**
+
+**Card layout:**
+┌─────────────────────────────────────────────────────────────┐
+│                                                             │
+│  [PHOTO]              Name                                  │
+│  Circular             Title                                 │
+│  150-180px                                                  │
+│                       Bio paragraph (3-5 sentences,         │
+│                       narrative style, not bullets)         │
+│                                                             │
+│                       [LinkedIn icon - optional]            │
+│                                                             │
+└─────────────────────────────────────────────────────────────┘
+
+**Photo styling:**
+- Circular crop
+- Consistent size (150-180px)
+- Subtle border (2px, Light Gray or Teal)
+- Professional but warm (not stiff corporate headshots if possible)
+
+---
+
+**LEADERSHIP TEAM MEMBERS:**
+
+---
+
+**1. Bill Turpin**
+**CEO & Co-Founder**
+
+"Bill has spent 30 years at the forefront of technology—from personal computing to the internet to cloud platforms. He was a founding CEO of four startups, including one that invented the JavaScript programming language, and held senior roles at Netscape, Borland, and Texas Instruments. He's advised venture funds like Kleiner Perkins and Redpoint, and was featured in Ben Horowitz's book 'The Hard Thing About Hard Things.'
+
+After decades in Silicon Valley, Bill saw healthcare as the next frontier for transformation. He partnered with Dr. Stanford to build Biography Health—bringing the same approach that revolutionized computing to the way we understand and act on our health."
+
+---
+
+**2. Dr. William Stanford, MD, PhD, FACP**
+**Chief Medical Officer & Co-Founder**
+
+"Dr. Stanford's path to precision medicine was unconventional. He started as an aerospace engineer at Texas Instruments before pivoting to medicine, completing the MD/PhD physician-scientist program at UCLA. He spent 15 years practicing hospital medicine at Cedars-Sinai, serving as attending physician for over 100,000 patients, and was elected by his peers as Clinical Chief of General Internal Medicine.
+
+In 2018, he completed certification in genetics and genomics through Stanford University and founded the Beverly Hills Institute for Precision Medicine. His clinical experience showed him that the tools existed to prevent disease—they just weren't reaching patients. Biography Health is his answer to that problem."
+
+---
+
+**3. Lucy Janoyan, MHA, NHA**
+**Chief Operating Officer**
+
+"Lucy brings over 20 years of healthcare operations experience to Biography Health. She previously served as Chief Operating Officer at CHE Behavioral Health Services, one of the largest behavioral health providers in the country, where she led clinical operations, product development, and strategic growth across all 50 states.
+
+Before CHE, she held senior leadership roles at Kaiser Permanente, Sava Senior Care, and Longwood Management Services. She holds a Master's in Health Administration from USC and is a licensed Nursing Home Administrator. At Biography Health, she ensures that our clinical operations deliver on our promise of accessible, high-quality precision medicine."
+
+---
+
+**4. Yelena Bykhovskaya, PhD**
+**Chief Scientific Officer**
+
+"Dr. Bykhovskaya is a geneticist with deep expertise in genomic research and variant analysis. She spent her career at Cedars-Sinai Medical Center, where she served as Principal Scientist in the Cornea Genetic Eye Institute and the Regenerative Medicine Institute.
+
+Her research has focused on the genetic underpinnings of disease, including genome-wide association studies and RNA sequencing. She's published extensively in peer-reviewed journals and brings rigorous scientific standards to everything Biography Health delivers. If your report says something, it's because the science supports it."
+
+---
+
+### SECTION 5: Medical Advisors
+
+**Layout:** Smaller cards than leadership, 2-3 per row
+
+**Background:** Light Gray #EDEDF0
+
+**Section headline (Montserrat Bold, Navy #172732, 28px):**
+Our Medical Advisors
+
+**Section intro (Montserrat Regular, #3F3F3F):**
+"Our advisors bring clinical expertise across internal medicine, epidemiology, genetics, and AI-driven diagnostics."
+
+---
+
+**Advisor cards (smaller format):**
+┌─────────────────────────────────────┐
+│  [PHOTO]     Name, Credentials      │
+│  100-120px   Title/Affiliation      │
+│  circular                           │
+│              2-3 sentence bio       │
+│                                     │
+└─────────────────────────────────────┘
+
+---
+
+**1. Dr. Philip Bretsky, MD, PhD, MPH, FACP**
+**Medical Advisor**
+
+"Dr. Bretsky is a board-certified internist in Santa Monica with a PhD in Epidemiology from USC and an MPH from Yale. His research spans Alzheimer's disease, cardiovascular risk factors, and cancer epidemiology. He's received the Irving Lasker Award for research from USC Keck School of Medicine and the Scholar-In-Training Award from the American Association of Cancer Research. He brings deep expertise in translating population-level research into individualized patient care."
+
+---
+
+**2. Dr. Kat Schmolly, MD**
+**Medical Advisor**
+
+"Dr. Schmolly is an internal medicine physician at Dartmouth Health and a US Air Force veteran who served as a flight medic. She earned her medical degree from UCLA's David Geffen School of Medicine on a Leaders of Tomorrow scholarship. She's the founder of zebraMD, an AI platform for diagnosing rare and genetic diseases, and has received an NSF Small Business Innovation Research Grant for her work. Her focus on making precision medicine practical and accessible aligns directly with Biography Health's mission."
+
+---
+
+### SECTION 6: Our Providers (Bridge to Provider Directory)
+
+**Layout:** Simple callout with link
+
+**Background:** White
+
+**Content:**
+
+Headline (Montserrat SemiBold, Navy, 24px):
+"Meet the physicians in our network."
+
+Body text:
+"We work with a growing network of physicians trained in precision medicine who can help you act on your results. Whether you need a doctor who understands genomics or want to share your results with your own physician, we can help."
+
+CTA link (Teal #5ECAAD):
+"View Our Provider Network →" (links to Provider Directory page)
+
+---
+
+### SECTION 7: Final CTA
+
+**Layout:** Centered, dark background
+
+**Background:** Navy #172732
+
+**Headline (white, Montserrat Bold, 28-32px):**
+"Ready to see what your DNA reveals?"
+
+**Subheadline (light gray #EDEDF0):**
+"Join the people taking control of their health with complete genetic insights."
+
+**CTA button (Teal #5ECAAD background, Navy text):**
+"Get Started →"
+
+**Secondary link (white, underlined):**
+"Have questions? Contact us →"
+
+---
+
+### SECTION 8: Footer
+
+Standard global footer.
+
+---
+
+## DESIGN NOTES
+
+### Narrative Styling
+- Use generous line height (1.7-1.8) for readability
+- Max-width 720px for narrative text blocks
+- Break up long narratives with subtle visual elements (pull quotes, dividers)
+- Bold key phrases within narrative to create scannable anchor points
+
+### Photos
+- All team photos should have consistent styling (circular, same size, similar lighting)
+- If professional headshots aren't available, placeholder silhouettes with names
+- Photos should feel warm and approachable, not stiff corporate
+
+### Pull Quotes (Optional)
+Consider adding 1-2 pull quotes in larger, styled text:
+- "What if we could see this coming?"
+- "Your data belongs to you. Full stop."
+
+Style: Montserrat SemiBold Italic, 24px, Purple #5143AD, centered with generous padding
+
+### Visual Rhythm
+- Alternate between white and Light Gray backgrounds to create sections
+- Use subtle DNA Strings or Biography Health Rings at very low opacity (5-10%) for texture
+- Don't overdesign—let the narrative breathe
+
+---
+
+## RESPONSIVE BEHAVIOR
+
+**Desktop (>1024px):**
+- Leadership cards: 2 per row
+- Advisor cards: 2-3 per row
+- Narrative text: centered, max-width 720px
+
+**Tablet (768-1024px):**
+- Leadership cards: 2 per row
+- Advisor cards: 2 per row
+- Narrative text: max-width 90%
+
+**Mobile (<768px):**
+- All cards stack to 1 per row
+- Narrative text: full width with padding
+- Photos remain centered above text in cards
+
+---
+
+## CONTENT PLACEHOLDERS
+
+If photos aren't available yet, use:
+- Circular placeholder with initials (e.g., "BT" for Bill Turpin)
+- Background color: Light Gray #EDEDF0
+- Text color: Navy #172732
+- Add note: "[Photo placeholder - replace with headshot]"
+
+---
+
+## WHAT THIS PAGE SHOULD NOT DO
+
+- ❌ Use bullet points for values or beliefs
+- ❌ List generic mission/vision/values in boxes
+- ❌ Sound like every other healthcare company
+- ❌ Use stock photos of diverse people in lab coats
+- ❌ Hide the founders' stories behind corporate speak
+- ❌ Feel cold, clinical, or impersonal
+
+## WHAT THIS PAGE SHOULD DO
+
+- ✅ Tell a compelling origin story
+- ✅ Make visitors feel like they know who's behind this
+- ✅ Build trust through transparency and specificity
+- ✅ Embed values into narrative (not list them)
+- ✅ Feel human, warm, and credible
+- ✅ Support a $1,250 purchase decision
+
+---
+
+## SUCCESS CRITERIA
+
+- [ ] Origin story is compelling and specific (not generic)
+- [ ] Leadership bios feel human, not corporate
+- [ ] Values are woven into narrative, not bullet-pointed
+- [ ] Page builds trust for a high-ticket purchase
+- [ ] Photos are consistent and professional (or placeholders clearly marked)
+- [ ] Advisors add credibility without overwhelming
+- [ ] Links to Provider Directory and Get Started are clear
+- [ ] Mobile experience is clean and readable
+- [ ] Brand guidelines followed throughout
+
+Build this page to make visitors feel like they know and trust the people behind Biography Health.

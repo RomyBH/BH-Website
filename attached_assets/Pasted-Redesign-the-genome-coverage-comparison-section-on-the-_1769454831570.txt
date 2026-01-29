@@ -1,0 +1,185 @@
+Redesign the genome coverage comparison section on the "What We Test" page. The current version is too small and subtle. This section needs to be a major visual moment that makes visitors immediately understand the difference between Biography Health and everything else.
+
+---
+
+## THE PROBLEM
+
+The current comparison visual:
+- Is too small and easy to scroll past
+- Doesn't communicate the magnitude of difference
+- Feels like an afterthought, not a key selling point
+- The circles are hard to compare at a glance
+
+This should be one of the most impactful sections on the page.
+
+---
+
+## DESIGN DIRECTION
+
+Create a full-width section that makes the comparison impossible to ignore. The goal is to make visitors think: "Wait, other tests only cover THAT much?"
+
+---
+
+## OPTION A: Visual Bar Comparison (Recommended)
+
+**Layout:** Full-width section with dark background (Navy #172732)
+
+**Headline (white, Montserrat Bold, 36-40px, centered):**
+Not all DNA tests see the same thing.
+
+**Subheadline (white/light gray, Montserrat Regular, 18px, centered):**
+Most genetic tests only scratch the surface. Here's what they're missing.
+
+**Visual: Three horizontal bars showing genome coverage**
+Consumer DNA Tests (23andMe, Ancestry)
+[█░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░] <1%
+↑ Tiny filled portion, rest is empty/faded
+Clinical Gene Panels
+[██░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░] 1-2%
+↑ Slightly more, still almost nothing
+Biography Health
+[██████████████████████████████████████████████████] 100%
+↑ Completely filled, vibrant color (Teal #5ECAAD)
+
+**Bar styling:**
+- Full width of content area (max-width 900px)
+- Height: 48-56px each
+- Background (empty portion): rgba(255,255,255,0.1)
+- Filled portion: 
+  - Consumer tests: Gray or muted color
+  - Clinical panels: Slightly brighter gray
+  - Biography Health: Teal #5ECAAD (glowing/emphasized)
+- Rounded corners on bars
+- Percentage label on right side of each bar
+- Label on left side identifying the test type
+
+**Additional context (below bars):**
+Three columns explaining what each misses:
+
+| Consumer DNA Tests | Clinical Panels | Biography Health |
+|---|---|---|
+| "Entertainment genetics. Good for ancestry curiosity, not health decisions." | "Looks at specific genes your doctor ordered. Misses everything else." | "Every gene. Every variant. Nothing left to chance." |
+
+**Visual enhancement:**
+- Add subtle glow or emphasis to the Biography Health bar
+- Consider animation: bars fill in sequentially as user scrolls into view
+- Add small icons: ❌ next to consumer/clinical, ✓ next to Biography
+
+---
+
+## OPTION B: Circle Size Comparison (More Dramatic)
+
+**Layout:** Full-width section, white or light background
+
+**Headline:**
+See the difference for yourself.
+
+**Visual: Three circles showing proportional genome coverage**
+
+The circles are sized PROPORTIONALLY to what they actually cover:
+Consumer Tests     Clinical Panels     Biography Health
+•                  ••             ████████████████
+(<1%)               (1-2%)              (100%)
+[Tiny dot]      [Slightly bigger      [MASSIVE circle
+dot]               filling space]
+
+**Sizing math:**
+- If Biography Health circle = 300px diameter (represents 100%)
+- Clinical panels circle = ~42px diameter (represents ~2%)
+- Consumer tests circle = ~30px diameter (represents <1%)
+
+This makes the comparison VISCERAL. The consumer test dot is basically invisible next to the Biography circle.
+
+**Labels below each:**
+- Consumer Tests: "<1% of your genome"
+- Clinical Panels: "1-2% of your genome"  
+- Biography Health: "100% of your genome"
+
+**Additional text:**
+"That tiny dot is what most DNA tests see. The rest? Unknown. Untested. Potentially life-changing information—left on the table."
+
+---
+
+## OPTION C: What You're Missing List
+
+**Layout:** Two-column section
+
+**Left column: The comparison visual (bars or circles)**
+
+**Right column: "What <1% coverage misses"**
+
+Bullet list with icons:
+- ❌ Most hereditary cancer genes
+- ❌ Comprehensive drug response data
+- ❌ Rare variants that run in families
+- ❌ Full carrier screening
+- ❌ Emerging genetic discoveries
+- ❌ Future reanalysis as science advances
+
+Then below:
+"Biography Health covers all of this. Nothing is left out."
+
+---
+
+## RECOMMENDED IMPLEMENTATION
+
+Use **Option A (horizontal bars)** as primary, with elements from Option C (the "what you're missing" context).
+
+**Full section structure:**
+
+1. Dark Navy background (#172732)
+2. Headline: "Not all DNA tests see the same thing."
+3. Three horizontal comparison bars (animated fill on scroll)
+4. Percentage labels prominent on each bar
+5. Three-column breakdown below explaining each
+6. Optional: "What <1% misses" callout
+
+**Section padding:** 80-100px top/bottom to give it room to breathe
+
+**Mobile adaptation:**
+- Bars stack vertically
+- Maintain proportional visual impact
+- Simplify to just bars + percentages + short labels
+
+---
+
+## ANIMATION (Optional but Recommended)
+
+When the section scrolls into view:
+1. Bars start empty
+2. Consumer test bar fills to <1% (quick, tiny fill)
+3. Clinical panel bar fills to 1-2% (slightly more, still tiny)
+4. Biography Health bar fills completely (satisfying full animation)
+5. Slight glow pulse on the Biography bar when complete
+
+This creates a moment of realization: "Oh wow, that's ALL they test?"
+
+---
+
+## COPY ALTERNATIVES
+
+**Headlines:**
+- "Not all DNA tests see the same thing."
+- "What most DNA tests miss."
+- "The difference is everything else."
+- "Consumer tests see this much. We see everything."
+
+**Subheadlines:**
+- "Most genetic tests only scratch the surface. Here's what they're missing."
+- "Would you make health decisions based on <1% of the information?"
+- "There's a reason we sequence your entire genome."
+
+---
+
+## SUCCESS CRITERIA
+
+After this redesign:
+- [ ] The comparison is impossible to miss when scrolling
+- [ ] The visual makes the difference feel dramatic and obvious
+- [ ] Visitors understand that consumer tests are inadequate
+- [ ] The section creates an emotional "aha" moment
+- [ ] Biography Health clearly "wins" the comparison
+- [ ] Works on both desktop and mobile
+- [ ] Fits brand guidelines (colors, typography)
+
+This section should make visitors feel like they'd be foolish to settle for anything less than whole genome sequencing.

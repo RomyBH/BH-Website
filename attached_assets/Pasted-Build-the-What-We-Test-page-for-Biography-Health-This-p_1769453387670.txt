@@ -1,0 +1,647 @@
+Build the "What We Test" page for Biography Health. This page must accomplish two goals: (1) impress visitors with the comprehensive scope of whole genome sequencing, and (2) make the information scannable and personally relevant by highlighting conditions people recognize and care about.
+
+This page should feel like Function Health's biomarker list—detailed enough to build trust, organized enough to not overwhelm.
+
+---
+
+## BRAND GUIDELINES (SAME AS HOMEPAGE)
+
+### Typography
+- Primary font: **Montserrat** (Google Fonts)
+- Extra Bold/Bold: Headlines
+- SemiBold: Subheadlines, category labels
+- Regular: Body copy
+- Light: Secondary text
+
+### Color Palette
+**Primary:**
+- Purple: #5143AD
+- Teal: #5ECAAD
+- Blue: #389CF6
+- Navy: #172732
+
+**Secondary:**
+- Coral: #FA8773
+- Yellow: #E8C742
+- Deep Teal: #296680
+- Light Gray: #EDEDF0
+
+**Text:** #3F3F3F
+
+### Design Elements
+- Biography Health Rings (deconstructed logo arcs)
+- Radiating Genomics Map
+- DNA Strings
+- Linear icons with consistent stroke weight
+
+---
+
+## PAGE STRUCTURE
+
+### SECTION 1: Hero
+
+**Layout:** Centered text with background visual
+
+**Background:** White with subtle Radiating Genomics Map at 5-10% opacity
+
+**Eyebrow (small, uppercase, Purple #5143AD):**
+WHOLE GENOME SEQUENCING
+
+**Headline (Montserrat Extra Bold, Navy #172732, 48px):**
+What one test reveals.
+
+**Subheadline (Montserrat Regular, #3F3F3F, 20px, max-width 680px):**
+Most DNA tests read less than 2% of your genome. We read all of it—over 6 billion data points analyzed for disease risk, drug response, hereditary conditions, and more.
+
+**Key stats row (three items, horizontal):**
+
+Stat 1:
+- Number: 100%
+- Label: Genome Coverage
+- Subtext: Every gene. Every variant.
+
+Stat 2:
+- Number: 300+
+- Label: Conditions Analyzed
+- Subtext: Disease risk, carrier status, hereditary
+
+Stat 3:
+- Number: 150+
+- Label: Medications
+- Subtext: Pharmacogenomic drug response
+
+**CTA button (Purple #5143AD):**
+Get Started →
+
+---
+
+### SECTION 2: "Conditions You've Heard Of" — Featured Highlights
+
+**Purpose:** Lead with the emotional hooks—conditions people actually recognize and worry about.
+
+**Layout:** Section with headline + 2 rows of featured condition cards
+
+**Headline (Montserrat Bold, Navy #172732):**
+The risks you've wondered about. Now you can know.
+
+**Subheadline (Montserrat Regular, #3F3F3F):**
+These are some of the most searched genetic conditions—and they're all included in your Biography Health report.
+
+**Featured condition cards (6-8 cards, grid layout):**
+
+Card styling:
+- White background
+- Subtle shadow
+- Rounded corners (12px)
+- Icon or small visual at top (optional)
+- Condition name: Montserrat SemiBold, Navy
+- Description: Montserrat Regular, #3F3F3F, 14px
+- Category tag: Small pill badge (Purple, Teal, or Blue based on category)
+
+**Featured conditions:**
+
+1. **BRCA1 & BRCA2**
+   Tag: Cancer Risk
+   Description: Genes associated with significantly elevated risk of breast and ovarian cancer. Knowing your status can guide screening and prevention.
+
+2. **APOE (Alzheimer's Risk)**
+   Tag: Neurological
+   Description: The APOE gene is the strongest genetic risk factor for late-onset Alzheimer's disease. Understanding your variant informs lifestyle and planning.
+
+3. **Lynch Syndrome**
+   Tag: Cancer Risk
+   Description: A hereditary condition that increases risk of colon, endometrial, and other cancers. Early detection enables life-saving surveillance.
+
+4. **MTHFR Variants**
+   Tag: Metabolic
+   Description: Affects how your body processes folate and B vitamins. Linked to cardiovascular risk, pregnancy complications, and mental health.
+
+5. **Factor V Leiden**
+   Tag: Cardiovascular
+   Description: The most common inherited blood clotting disorder. Critical to know before surgery, pregnancy, or starting certain medications.
+
+6. **Familial Hypercholesterolemia**
+   Tag: Cardiovascular
+   Description: Causes dangerously high cholesterol from birth. Often undiagnosed until a cardiac event. Genetic testing is the only definitive diagnosis.
+
+7. **Hereditary Hemochromatosis**
+   Tag: Metabolic
+   Description: Causes iron overload that can damage organs over time. Highly treatable when caught early through genetic testing.
+
+8. **Pharmacogenomics (Drug Response)**
+   Tag: Medications
+   Description: Includes genes like CYP2D6, CYP2C19, and others that determine how you metabolize 150+ common medications.
+
+**Design note:** These cards should feel "clickable" even if they don't expand—they signal depth and specificity.
+
+---
+
+### SECTION 3: Comparison Callout
+
+**Layout:** Horizontal banner, accent background
+
+**Background:** Purple #5143AD at 10% opacity or Light Teal
+
+**Content (centered):**
+
+Headline (Montserrat SemiBold, Navy #172732):
+"Consumer DNA tests cover less than 1% of your genome. Clinical panels cover 1-2%. Biography Health covers 100%."
+
+**Optional:** Small comparison icons showing partial circle vs. full circle
+
+---
+
+### SECTION 4: Full Category Breakdown
+
+**Purpose:** Show the complete scope, organized by category. This is the "Function Health biomarker list" equivalent.
+
+**Layout:** 
+- Left sidebar: Category navigation (sticky on desktop)
+- Right content area: Expandable category sections
+
+**Category navigation (sticky sidebar on desktop, horizontal tabs on mobile):**
+- Disease Risk
+- Drug Response (Pharmacogenomics)
+- Carrier Screening
+- Hereditary Conditions
+- Fitness & Performance
+- Nutrition & Metabolism
+- Ancestry
+
+**Each category section structure:**
+[CATEGORY ICON] [CATEGORY NAME]
+[Brief description of what this category covers - 2 sentences max]
+[SUBCATEGORY OR CONDITION LIST]
+
+Expandable/collapsible groups
+Shows condition name + brief description
+Conditions people recognize should be marked with a "Common" or "Featured" badge
+
+
+---
+
+#### CATEGORY 1: Disease Risk (Polygenic Risk Scores)
+
+**Section header:**
+Icon: Heart or shield icon (linear, Teal #5ECAAD)
+Title: Disease Risk
+Description: Polygenic risk scores analyze hundreds to thousands of genetic variants to estimate your predisposition to complex diseases. These aren't diagnoses—they're insights that help you and your doctor prioritize prevention.
+
+**Subcategories with conditions:**
+
+**Cancer Risk**
+- Breast Cancer ⭐ (Featured)
+- Prostate Cancer ⭐
+- Colorectal Cancer ⭐
+- Lung Cancer
+- Ovarian Cancer
+- Melanoma
+- Pancreatic Cancer
+- Bladder Cancer
+- Thyroid Cancer
+- Kidney Cancer
+- Endometrial Cancer
+- Gastric Cancer
+
+**Cardiovascular**
+- Coronary Artery Disease ⭐
+- Atrial Fibrillation ⭐
+- Heart Failure
+- Stroke
+- Peripheral Artery Disease
+- Aortic Aneurysm
+- Venous Thromboembolism
+
+**Neurological**
+- Alzheimer's Disease ⭐
+- Parkinson's Disease
+- Multiple Sclerosis
+- Migraine
+- Epilepsy
+
+**Metabolic**
+- Type 2 Diabetes ⭐
+- Obesity Risk
+- Non-Alcoholic Fatty Liver Disease
+- Gout
+
+**Autoimmune**
+- Rheumatoid Arthritis
+- Lupus (SLE)
+- Celiac Disease
+- Inflammatory Bowel Disease
+- Psoriasis
+
+**Other**
+- Chronic Kidney Disease
+- Osteoporosis
+- Age-Related Macular Degeneration
+- Glaucoma
+
+**Design:** Use expandable/collapsible subcategories. Show count of conditions in each subcategory. Mark well-known conditions with a ⭐ or "Featured" badge.
+
+---
+
+#### CATEGORY 2: Drug Response (Pharmacogenomics)
+
+**Section header:**
+Icon: Pill or Rx icon (linear, Purple #5143AD)
+Title: Drug Response
+Description: Your genes affect how you metabolize medications—meaning standard doses might be too much, too little, or simply ineffective for your body. We analyze your response to 150+ medications across major drug classes.
+
+**Key genes analyzed:**
+- CYP2D6 ⭐
+- CYP2C19 ⭐
+- CYP2C9
+- CYP3A4
+- CYP1A2
+- VKORC1
+- SLCO1B1
+- DPYD
+- TPMT
+- UGT1A1
+- HLA-B
+
+**Drug classes covered:**
+
+**Pain Management**
+- Codeine ⭐
+- Tramadol
+- Oxycodone
+- Hydrocodone
+- NSAIDs (ibuprofen response)
+
+**Mental Health**
+- SSRIs (Prozac, Zoloft, Lexapro) ⭐
+- SNRIs (Effexor, Cymbalta)
+- Tricyclic antidepressants
+- Benzodiazepines
+- Antipsychotics
+
+**Cardiovascular**
+- Warfarin ⭐
+- Clopidogrel (Plavix) ⭐
+- Statins ⭐
+- Beta blockers
+- ACE inhibitors
+
+**Oncology**
+- 5-Fluorouracil
+- Capecitabine
+- Tamoxifen
+- Thiopurines
+
+**Anesthesia**
+- Succinylcholine sensitivity
+- Malignant hyperthermia risk
+
+**Other**
+- Proton pump inhibitors (Prilosec, Nexium)
+- Metformin
+- Immunosuppressants
+
+**Callout box:**
+"Nearly 99% of people have at least one genetic variant affecting how they respond to medications. Most will never know until a drug doesn't work—or causes serious side effects."
+
+---
+
+#### CATEGORY 3: Carrier Screening
+
+**Section header:**
+Icon: DNA strand or family icon (linear, Blue #389CF6)
+Title: Carrier Screening
+Description: You can carry a genetic variant without ever showing symptoms—but you could pass it to your children. Carrier screening identifies recessive conditions you may carry.
+
+**Conditions screened (200+ total, highlight key ones):**
+
+**Most Common:**
+- Cystic Fibrosis ⭐
+- Sickle Cell Disease ⭐
+- Tay-Sachs Disease ⭐
+- Spinal Muscular Atrophy (SMA) ⭐
+- Fragile X Syndrome ⭐
+- Beta Thalassemia
+- Alpha Thalassemia
+- Phenylketonuria (PKU)
+- Gaucher Disease
+- Canavan Disease
+- Familial Dysautonomia
+- Bloom Syndrome
+- Fanconi Anemia
+- Niemann-Pick Disease
+- Pompe Disease
+- Wilson Disease
+- Galactosemia
+
+**Expandable:** "+ View all 200+ carrier conditions screened"
+
+**Callout box:**
+"80% of babies born with recessive genetic conditions have no known family history. Carrier screening is the only way to know your status before it matters."
+
+---
+
+#### CATEGORY 4: Hereditary Conditions (Monogenic Variants)
+
+**Section header:**
+Icon: Family tree or gene icon (linear, Purple #5143AD)
+Title: Hereditary Conditions
+Description: Single-gene variants that can directly cause or significantly increase risk for specific conditions. Unlike polygenic scores, these are definitive genetic findings.
+
+**Conditions screened:**
+
+**Hereditary Cancers**
+- BRCA1/BRCA2 (Breast/Ovarian Cancer) ⭐
+- Lynch Syndrome (MLH1, MSH2, MSH6, PMS2) ⭐
+- Li-Fraumeni Syndrome (TP53)
+- Familial Adenomatous Polyposis (APC)
+- MUTYH-Associated Polyposis
+- Cowden Syndrome (PTEN)
+- Hereditary Diffuse Gastric Cancer (CDH1)
+
+**Cardiovascular**
+- Familial Hypercholesterolemia (LDLR, APOB, PCSK9) ⭐
+- Hypertrophic Cardiomyopathy ⭐
+- Dilated Cardiomyopathy
+- Arrhythmogenic Right Ventricular Cardiomyopathy
+- Long QT Syndrome
+- Brugada Syndrome
+- Marfan Syndrome
+- Loeys-Dietz Syndrome
+
+**Neurological**
+- APOE4 (Alzheimer's Risk) ⭐
+- Huntington's Disease
+- Hereditary Neuropathies (Charcot-Marie-Tooth)
+
+**Metabolic**
+- Hereditary Hemochromatosis ⭐
+- Wilson Disease
+- Alpha-1 Antitrypsin Deficiency
+- Fabry Disease
+
+**Blood Disorders**
+- Factor V Leiden ⭐
+- Prothrombin G20210A
+- Hemophilia A & B
+
+**Connective Tissue**
+- Ehlers-Danlos Syndrome
+- Osteogenesis Imperfecta
+
+---
+
+#### CATEGORY 5: Fitness & Performance
+
+**Section header:**
+Icon: Running figure or muscle icon (linear, Teal #5ECAAD)
+Title: Fitness & Performance
+Description: Genetic insights into how your body responds to exercise, recovers from training, and builds muscle.
+
+**Traits analyzed:**
+- Muscle fiber composition (power vs. endurance)
+- VO2 max potential
+- Recovery speed
+- Injury risk (ACL, Achilles)
+- Caffeine metabolism & athletic performance
+- Lactate clearance
+- Muscle damage susceptibility
+- Aerobic capacity
+- Strength potential
+- Exercise motivation (genetic component)
+
+---
+
+#### CATEGORY 6: Nutrition & Metabolism
+
+**Section header:**
+Icon: Apple or nutrients icon (linear, Blue #389CF6)
+Title: Nutrition & Metabolism
+Description: How your body processes nutrients, vitamins, and dietary components—personalized to your genetics.
+
+**Traits analyzed:**
+
+**Vitamin & Mineral Processing**
+- Vitamin D metabolism
+- Vitamin B12 absorption
+- Folate metabolism (MTHFR) ⭐
+- Iron absorption
+- Calcium metabolism
+- Omega-3 conversion
+
+**Macronutrient Response**
+- Carbohydrate sensitivity
+- Fat metabolism
+- Protein utilization
+- Saturated fat response
+
+**Food Sensitivities**
+- Lactose intolerance ⭐
+- Gluten sensitivity (HLA-DQ2/DQ8)
+- Caffeine metabolism ⭐
+- Alcohol flush reaction
+- Bitter taste perception
+
+**Metabolic Traits**
+- Obesity risk
+- Weight loss response to diet types
+- Appetite regulation
+- Blood sugar response
+
+---
+
+#### CATEGORY 7: Ancestry
+
+**Section header:**
+Icon: Globe or tree icon (linear, Purple #5143AD)
+Title: Ancestry
+Description: A complete view of your genetic heritage—not just broad continental regions, but detailed population analysis.
+
+**What's included:**
+- Continental ancestry breakdown
+- Regional population analysis
+- Ancestry composition over time
+- Maternal haplogroup (mitochondrial DNA)
+- Paternal haplogroup (Y-chromosome, if applicable)
+- Neanderthal ancestry percentage
+- Migration patterns
+
+---
+
+### SECTION 5: What You'll Receive
+
+**Purpose:** Make the deliverable tangible. Show people exactly what they get.
+
+**Layout:** Section header + visual breakdown of reports
+
+**Headline (Montserrat Bold, Navy #172732):**
+Your complete analysis package.
+
+**Subheadline:**
+One test. Eight specialized reports. One synthesized Blueprint.
+
+**Report cards (8 cards in grid):**
+
+Card styling:
+- White background
+- Small icon representing report type
+- Report name: Montserrat SemiBold
+- Provider: Small text, #3F3F3F
+- Brief description
+
+1. **Ancestry Report**
+   Provider: Galatea Bio
+   Description: Detailed genetic ancestry and heritage composition
+
+2. **Fitness Report**
+   Provider: DDNA
+   Description: Exercise response, recovery, and athletic performance
+
+3. **Nutrition Report**
+   Provider: DDNA
+   Description: Nutrient processing, dietary insights, and metabolism
+
+4. **Disease Risk Scores**
+   Provider: DDNA
+   Description: Polygenic risk scores across multiple health conditions
+
+5. **Cancer Risk Scores**
+   Provider: Galatea Bio
+   Description: Specialized cancer risk assessment
+
+6. **Cardiometabolic Risk Scores**
+   Provider: Galatea Bio
+   Description: Heart health, diabetes, and metabolic conditions
+
+7. **Drug Response Report**
+   Provider: DDNA
+   Description: Pharmacogenomics for 150+ medications
+
+8. **Hereditary Variants Report**
+   Provider: Breakthrough Genomics
+   Description: Single-gene screening for hereditary conditions
+
+**Plus: The DNAbled Blueprint**
+Large card or highlighted section:
+"All eight reports synthesized into one personalized health strategy—with prioritized recommendations, medication considerations, screening strategies, and actionable next steps for you and your physician."
+
+**CTA:** "View Sample Reports →" (link to sample report page or modal)
+
+---
+
+### SECTION 6: Future-Proof Callout
+
+**Layout:** Full-width banner, Navy #172732 background
+
+**Headline (white text):**
+Your genome doesn't change. The science does.
+
+**Body (white/light text):**
+When you sequence your whole genome, you're not just getting today's insights. As research advances and new discoveries emerge, your existing data can be reanalyzed—no new test required. Your results get smarter over time.
+
+**Visual:** DNA Strings pattern at 15% opacity as background texture
+
+---
+
+### SECTION 7: Final CTA
+
+**Layout:** Centered, generous padding
+
+**Headline (Montserrat Bold, Navy #172732):**
+Ready to see what your DNA reveals?
+
+**Subheadline:**
+One test. Every gene. Insights for life.
+
+**CTA button (Purple #5143AD):**
+Get Started →
+
+**Secondary link:**
+"Have questions? See How It Works →"
+
+---
+
+## SEARCH & FILTER FUNCTIONALITY (Optional Enhancement)
+
+If technically feasible, add:
+
+**Search bar at top of category section:**
+Placeholder: "Search for a condition, gene, or medication..."
+
+**Filter pills:**
+- All
+- Cancer
+- Cardiovascular  
+- Neurological
+- Medications
+- Carrier Conditions
+
+This helps visitors find specific conditions they're worried about.
+
+---
+
+## RESPONSIVE BEHAVIOR
+
+**Desktop (>1024px):**
+- Sticky category sidebar navigation
+- Multi-column grids for cards
+- Expandable condition lists
+
+**Tablet (640-1024px):**
+- Category navigation becomes horizontal tabs
+- 2-column grids
+
+**Mobile (<640px):**
+- Category navigation as dropdown or accordion
+- Single column layout
+- Condition lists fully collapsed by default
+- "Featured" conditions always visible
+
+---
+
+## TECHNICAL NOTES
+
+**Data structure for conditions:**
+```javascript
+const categories = {
+  diseaseRisk: {
+    name: "Disease Risk",
+    icon: "shield",
+    color: "#5ECAAD",
+    description: "Polygenic risk scores...",
+    subcategories: {
+      cancer: {
+        name: "Cancer Risk",
+        conditions: [
+          { name: "Breast Cancer", featured: true, description: "..." },
+          { name: "Prostate Cancer", featured: true, description: "..." },
+          // ...
+        ]
+      },
+      // ...
+    }
+  },
+  // ...
+};
+```
+
+This structure allows:
+- Easy filtering
+- Search functionality
+- Featured condition highlighting
+- Future expansion
+
+---
+
+## SUCCESS CRITERIA
+
+- [ ] Page clearly communicates the scope of whole genome sequencing
+- [ ] Featured conditions (BRCA, APOE, etc.) are prominent and easy to find
+- [ ] Full condition lists are available but don't overwhelm
+- [ ] Categories are easy to navigate
+- [ ] "What You'll Receive" section makes the deliverable tangible
+- [ ] Comparison to consumer tests is clear
+- [ ] Page drives toward "Get Started" CTA
+- [ ] Mobile experience is clean and usable
+- [ ] Brand guidelines are followed throughout
+
+Build this page to impress visitors with comprehensiveness while remaining scannable and personally relevant.

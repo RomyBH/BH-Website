@@ -1,0 +1,278 @@
+Build a modern, conversion-focused homepage for Biography Health, a direct-to-consumer whole genome sequencing company. The design should be clean, premium, and aspirational—similar to Function Health (functionhealth.com) but distinct.
+
+## Brand Guidelines
+
+**Color Palette:**
+- Primary: Deep teal (#0D4F4F) or navy (#1a2b4a)
+- Background: Warm white/cream (#FAFAF8) or pure white
+- Accent/CTA: Soft gold (#C9A227) or vibrant teal (#00A89D)
+- Text: Dark charcoal (#1a1a1a) for headers, medium gray (#4a4a4a) for body
+
+**Typography:**
+- Headers: Modern sans-serif (Inter, Apercu, or similar) - bold, clean
+- Body: Same family, regular weight, highly readable
+- Keep generous line spacing (1.5-1.6)
+
+**Design Principles:**
+- Generous whitespace—let content breathe
+- Minimal use of bullet points in main content
+- Subtle animations on scroll (fade-in sections)
+- Mobile-first responsive design
+- No cheesy stock photos—use abstract visuals, gradients, or minimal illustrations
+
+---
+
+## Page Structure & Copy
+
+### 1. NAVIGATION BAR
+- Logo: "Biography Health" (left)
+- Nav items: What We Test | How It Works | For Physicians | Pricing
+- CTA button (right): "Get Started"
+- Sticky on scroll, with subtle background blur
+
+---
+
+### 2. HERO SECTION
+
+**Layout:** Split or full-width with text overlay
+
+**Headline (large, bold):**
+"Your complete genetic blueprint. Finally in your hands."
+
+**Subheadline (medium, lighter weight):**
+"Whole genome sequencing with AI-powered insights—delivered directly to you. Understand your risks, optimize your health, and bring your doctor into the conversation when you're ready."
+
+**CTA Button:** "Get Started" (primary color, prominent)
+**Secondary link:** "See What We Test →"
+
+**Visual:** Abstract DNA visualization that feels artistic, not clinical. Could be flowing lines, gradient waves, or subtle double helix rendered in a modern/minimal way. Alternatively, a confident person in a lifestyle setting (not medical).
+
+---
+
+### 3. SOCIAL PROOF BAR (optional)
+
+Simple horizontal bar with:
+- "Whole Genome Sequencing" | "AI-Powered Analysis" | "Clinically Reviewed" | "Your Data, Your Control"
+
+Or trust badges if available (CLIA certified, CAP accredited, HIPAA compliant)
+
+---
+
+### 4. PROBLEM SECTION
+
+**Headline:**
+"Your doctor can't protect you from what they can't see."
+
+**Body copy (2-3 short paragraphs, no bullets):**
+"Annual checkups catch problems after they start. Family history is incomplete. Most DNA tests only skim the surface—reading less than 1% of your genome.
+
+Your DNA holds answers to hundreds of conditions, drug reactions, and inherited risks. But until now, getting the full picture meant navigating a confusing, expensive medical system.
+
+Not anymore."
+
+**Visual:** Abstract visual showing incomplete vs. complete picture—could be a puzzle completing, fog clearing, or fragmented shapes becoming whole.
+
+---
+
+### 5. WHAT YOU GET SECTION
+
+**Headline:**
+"One test. A lifetime of clarity."
+
+**Body intro:**
+"Biography Health reads 100% of your genetic code—not the 1-2% most tests cover. Our AI analyzes your results against the latest research and delivers a clear, actionable report directly to you. No referrals. No confusion. Just answers."
+
+**Three cards/columns:**
+
+Card 1:
+- Icon: Complete circle or full genome visual
+- Title: "Complete"
+- Text: "Whole genome sequencing—every gene, every variant, nothing skipped."
+
+Card 2:
+- Icon: Lightbulb or clarity symbol
+- Title: "Clear"
+- Text: "AI-powered insights translated into language you can actually use."
+
+Card 3:
+- Icon: User/person icon or key
+- Title: "Yours"
+- Text: "Delivered to you. Share with your doctor when and if you choose."
+
+---
+
+### 6. WHAT YOU'LL DISCOVER SECTION
+
+**Headline:**
+"Know what's written in your DNA."
+
+**Layout:** Visual cards or icon grid (5-6 items)
+
+1. **Disease Risk**
+   Cardiac, cancer, neurological, metabolic conditions
+   
+2. **Drug Response**
+   Which medications work for your body—and which don't
+   
+3. **Carrier Status**
+   What you could pass to future generations
+   
+4. **Hereditary Conditions**
+   Confirm what runs in your family
+   
+5. **Fitness & Nutrition**
+   How your body responds to exercise and diet
+   
+6. **Ancestry**
+   Your complete genetic heritage
+
+**CTA button:** "See Everything We Test →"
+
+---
+
+### 7. HOW IT WORKS PREVIEW
+
+**Headline:**
+"Simple. Private. Empowering."
+
+**Layout:** Horizontal steps or vertical timeline (4 steps)
+
+Step 1:
+- Number/icon: "1"
+- Title: "Order your kit"
+- Text: "Delivered to your door"
+
+Step 2:
+- Number/icon: "2"
+- Title: "Collect your sample"
+- Text: "Simple saliva collection at home"
+
+Step 3:
+- Number/icon: "3"
+- Title: "Get your results"
+- Text: "AI-powered report, clinically reviewed"
+
+Step 4:
+- Number/icon: "4"
+- Title: "Take action"
+- Text: "On your own or with your doctor"
+
+**CTA:** "See How It Works →"
+
+---
+
+### 8. COMPARISON SECTION
+
+**Headline:**
+"Not all DNA tests are created equal."
+
+**Layout:** Comparison table
+
+| Feature | Consumer Tests (23andMe, Ancestry) | Clinical Panels | Biography Health |
+|---------|-----------------------------------|-----------------|------------------|
+| Genome coverage | <1% | 1-2% | 100% |
+| Conditions analyzed | Limited traits | Specific genes only | 300+ conditions |
+| Drug response | Basic | Sometimes | Comprehensive |
+| Carrier screening | Partial | Varies | Full |
+| Future-proof | No | No | Yes |
+| You own your data | Limited | Rarely | Completely |
+
+Highlight the Biography column visually (background color or border)
+
+---
+
+### 9. EMPOWERMENT SECTION
+
+**Headline:**
+"Your health. Your data. Your decision."
+
+**Body copy:**
+"This is your genetic information—not your insurance company's, not locked in some hospital system. You decide what to do with it.
+
+Share it with your doctor, keep it private, or revisit it in 10 years when the science has advanced. Your genome doesn't change. Your insights keep getting smarter."
+
+**Visual:** Person in empowered pose or having collaborative conversation with physician (illustrated or photo, warm tones)
+
+---
+
+### 10. TRUST/CREDIBILITY SECTION
+
+**Headline:**
+"Serious science. Simple experience."
+
+**Layout:** Horizontal row of badges/icons with labels
+
+- CLIA-certified lab
+- CAP-accredited  
+- HIPAA compliant
+- Clinically reviewed
+- Your data stays yours
+
+---
+
+### 11. FINAL CTA SECTION
+
+**Layout:** Full-width, slightly different background color (subtle teal or cream)
+
+**Headline:**
+"The answers are already inside you."
+
+**Body:**
+"One test. Every gene. Insights for life."
+
+**CTA Button (large):** "Get Started"
+
+**Visual:** Aspirational lifestyle image or warm abstract gradient
+
+---
+
+### 12. FOOTER
+
+**Layout:** Standard multi-column footer
+
+Column 1: Biography Health logo + tagline "Your complete genetic story"
+
+Column 2 - Product:
+- What We Test
+- How It Works
+- Pricing
+- For Physicians
+
+Column 3 - Company:
+- About
+- Privacy
+- Terms
+- Contact
+
+Column 4 - Connect:
+- Email signup: "Get health insights delivered" + email input + subscribe button
+
+Bottom bar: © 2025 Biography Health. All rights reserved. | Privacy Policy | Terms of Service
+
+---
+
+## Technical Requirements
+
+- Framework: React or Next.js preferred
+- Styling: Tailwind CSS
+- Animations: Framer Motion for subtle scroll animations (fade-in, slide-up)
+- Fully responsive (mobile, tablet, desktop breakpoints)
+- Fast loading—optimize images, lazy load below-fold content
+- Accessible (proper heading hierarchy, alt text, color contrast)
+
+## Interaction Details
+
+- CTA buttons: Subtle hover effect (darken or scale slightly)
+- Cards: Subtle shadow lift on hover
+- Navigation: Smooth scroll to sections if defined, or link to separate pages
+- Mobile: Hamburger menu, full-screen nav overlay
+
+## Assets Needed
+
+- Biography Health logo (placeholder if not provided)
+- Abstract DNA/genome visualization for hero
+- Simple icons for each category (can use Lucide, Heroicons, or custom)
+- Trust badge icons
+- Optional: lifestyle photography (confident individuals, warm lighting, non-clinical)
+
+Build this as a single-page React component or multi-component structure. Prioritize clean code, semantic HTML, and smooth user experience.
